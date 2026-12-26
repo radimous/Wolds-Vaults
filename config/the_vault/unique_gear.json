@@ -282,7 +282,7 @@
         ],
         "SUFFIX": [
           [
-          "the_vault:mod_cooldown_reduction",
+            "the_vault:mod_cooldown_reduction",
             "the_vault:mod_mana_regen",
             "the_vault:mod_healing_efficiency"
           ]

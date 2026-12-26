@@ -21,7 +21,14 @@
           "step": 0.5,
           "at0": 165.3728198542859,
           "at100": 1213.0174740776056,
-          "shape": 0.95
+          "shape": 0.95,
+          "perSlot": {
+            "battlestaff": {
+              "at0": 153.1875,
+              "at100": 1123.6372,
+              "shape": 0.95
+            }
+          }
         }
       ]
     },
@@ -61,7 +68,24 @@
           "step": 1.0,
           "at0": 84.32375076304608,
           "at100": 666.4803023308112,
-          "shape": 1.85
+          "shape": 1.85,
+          "perSlot": {
+            "trident": {
+              "at0": 94.8205,
+              "at100": 749.4447,
+              "shape": 1.85
+            },
+            "battlestaff": {
+              "at0": 45.4858,
+              "at100": 359.5122,
+              "shape": 1.85
+            },
+            "rang": {
+              "at0": 43.9113,
+              "at100": 347.0675,
+              "shape": 1.85
+            }
+          }
         }
       ]
     },
@@ -89,6 +113,18 @@
             "axe": {
               "min": -2.42,
               "max": -2.42
+            },
+            "trident": {
+              "min": -2.843,
+              "max": -2.843
+            },
+            "battlestaff": {
+              "min": -1.9711,
+              "max": -1.9711
+            },
+            "rang": {
+              "min": -2.51,
+              "max": -2.51
             }
           }
         }
@@ -110,7 +146,14 @@
           "step": 0.01,
           "at0": 0.075,
           "at100": 0.28,
-          "shape": 1.05
+          "shape": 1.05,
+          "perSlot": {
+            "battlestaff": {
+              "at0": 0.0562,
+              "at100": 0.21,
+              "shape": 1.05
+            }
+          }
         }
       ]
     },
@@ -231,6 +274,26 @@
               "at0": 19200.0,
               "at100": 26700.5,
               "shape": 1.1
+            },
+            "trident": {
+              "at0": 4444.2293,
+              "at100": 11009.4888,
+              "shape": 0.9
+            },
+            "battlestaff": {
+              "at0": 5117.5974,
+              "at100": 12677.5931,
+              "shape": 0.9
+            },
+            "loot_sack": {
+              "at0": 7619.5767,
+              "at100": 19701.9055,
+              "shape": 1.4
+            },
+            "plushie": {
+              "at0": 5926.0082,
+              "at100": 15322.853,
+              "shape": 1.4
             }
           }
         }
@@ -284,7 +347,14 @@
           "step": 0.1,
           "at0": 3.6926764739078,
           "at100": 29.5,
-          "shape": 2.15
+          "shape": 2.15,
+          "perSlot": {
+            "rang": {
+              "at0": 4.5033,
+              "at100": 35.9756,
+              "shape": 2.15
+            }
+          }
         }
       ]
     },
@@ -502,7 +572,14 @@
           "at100": 0.7294772056270106,
           "shape": 0.3,
           "greater": 2.436,
-          "legendary": 3.2
+          "legendary": 3.2,
+          "perSlot": {
+            "battlestaff": {
+              "at0": 0.2716,
+              "at100": 0.7903,
+              "shape": 0.3
+            }
+          }
         }
       ],
       "tags": [
@@ -1890,7 +1967,24 @@
           "at100": 108.48635365735029,
           "shape": 1.55,
           "greater": 1.495,
-          "legendary": 2.491
+          "legendary": 2.491,
+          "perSlot": {
+            "trident": {
+              "at0": 42.3615,
+              "at100": 304.9346,
+              "shape": 1.55
+            },
+            "battlestaff": {
+              "at0": 18.3295,
+              "at100": 131.9429,
+              "shape": 1.55
+            },
+            "rang": {
+              "at0": 38.6956,
+              "at100": 278.546,
+              "shape": 1.55
+            }
+          }
         }
       ],
       "tags": [
@@ -1965,7 +2059,14 @@
           "at100": 1.658718938333418,
           "shape": 1.5,
           "greater": 1.437,
-          "legendary": 1.841
+          "legendary": 1.841,
+          "perSlot": {
+            "plushie": {
+              "at0": 0.555,
+              "at100": 1.9549,
+              "shape": 1.5
+            }
+          }
         }
       ],
       "tags": [
@@ -1990,7 +2091,14 @@
           "at100": 1.658718938333418,
           "shape": 1.5,
           "greater": 1.437,
-          "legendary": 1.841
+          "legendary": 1.841,
+          "perSlot": {
+            "plushie": {
+              "at0": 0.555,
+              "at100": 1.9549,
+              "shape": 1.5
+            }
+          }
         }
       ],
       "tags": [
@@ -2015,7 +2123,14 @@
           "at100": 1.658718938333418,
           "shape": 1.5,
           "greater": 1.437,
-          "legendary": 1.841
+          "legendary": 1.841,
+          "perSlot": {
+            "plushie": {
+              "at0": 0.555,
+              "at100": 1.9549,
+              "shape": 1.5
+            }
+          }
         }
       ],
       "tags": [
@@ -2040,7 +2155,14 @@
           "at100": 1.658718938333418,
           "shape": 1.5,
           "greater": 1.437,
-          "legendary": 1.841
+          "legendary": 1.841,
+          "perSlot": {
+            "plushie": {
+              "at0": 0.555,
+              "at100": 1.9549,
+              "shape": 1.5
+            }
+          }
         }
       ],
       "tags": [
@@ -2065,7 +2187,14 @@
           "at100": 1.658718938333418,
           "shape": 1.5,
           "greater": 1.437,
-          "legendary": 1.841
+          "legendary": 1.841,
+          "perSlot": {
+            "plushie": {
+              "at0": 0.555,
+              "at100": 1.9549,
+              "shape": 1.5
+            }
+          }
         }
       ],
       "tags": [
@@ -2115,7 +2244,14 @@
           "at100": 1.658718938333418,
           "shape": 1.5,
           "greater": 1.437,
-          "legendary": 1.841
+          "legendary": 1.841,
+          "perSlot": {
+            "plushie": {
+              "at0": 0.555,
+              "at100": 1.9549,
+              "shape": 1.5
+            }
+          }
         }
       ],
       "tags": [
@@ -2298,7 +2434,14 @@
           "at100": 0.505,
           "shape": 2.6,
           "greater": 1.297,
-          "legendary": 1.594
+          "legendary": 1.594,
+          "perSlot": {
+            "loot_sack": {
+              "at0": 0.0582,
+              "at100": 0.28,
+              "shape": 2.6
+            }
+          }
         }
       ],
       "tags": [
@@ -2323,7 +2466,14 @@
           "at100": 0.605,
           "shape": 2.3,
           "greater": 1.331,
-          "legendary": 1.785
+          "legendary": 1.785,
+          "perSlot": {
+            "loot_sack": {
+              "at0": 0.0969,
+              "at100": 0.335,
+              "shape": 2.3
+            }
+          }
         }
       ],
       "tags": [
@@ -2372,7 +2522,21 @@
           "min": 0.02,
           "max": 0.1,
           "greater": 2.087,
-          "legendary": 2.824
+          "legendary": 2.824,
+          "perSlot": {
+            "trident": {
+              "min": 0.0165,
+              "max": 0.0826
+            },
+            "battlestaff": {
+              "min": 0.0157,
+              "max": 0.0783
+            },
+            "rang": {
+              "min": 0.0165,
+              "max": 0.0826
+            }
+          }
         }
       ],
       "tags": [
@@ -2423,7 +2587,14 @@
           "at100": 16.05,
           "shape": 0.75,
           "greater": 1.561,
-          "legendary": 2.184
+          "legendary": 2.184,
+          "perSlot": {
+            "loot_sack": {
+              "at0": 14.9237,
+              "at100": 43.55,
+              "shape": 0.75
+            }
+          }
         }
       ],
       "tags": [
@@ -2448,7 +2619,14 @@
           "at100": 7.5,
           "shape": 1.35,
           "greater": 1.267,
-          "legendary": 1.667
+          "legendary": 1.667,
+          "perSlot": {
+            "plushie": {
+              "at0": 0.6,
+              "at100": 3.0,
+              "shape": 1.35
+            }
+          }
         }
       ],
       "tags": [
@@ -2473,7 +2651,29 @@
           "at100": 0.555,
           "shape": 1.45,
           "greater": 1.27,
-          "legendary": 1.631
+          "legendary": 1.631,
+          "perSlot": {
+            "trident": {
+              "at0": 0.0586,
+              "at100": 0.26,
+              "shape": 1.45
+            },
+            "battlestaff": {
+              "at0": 0.0721,
+              "at100": 0.32,
+              "shape": 1.45
+            },
+            "plushie": {
+              "at0": 0.0507,
+              "at100": 0.225,
+              "shape": 1.45
+            },
+            "rang": {
+              "at0": 0.0507,
+              "at100": 0.225,
+              "shape": 1.45
+            }
+          }
         }
       ],
       "tags": [
@@ -2498,7 +2698,14 @@
           "at100": 0.144,
           "shape": 0.85,
           "greater": 1.927,
-          "legendary": 2.762
+          "legendary": 2.762,
+          "perSlot": {
+            "battlestaff": {
+              "at0": 0.0483,
+              "at100": 0.176,
+              "shape": 0.85
+            }
+          }
         }
       ],
       "tags": [
@@ -2598,7 +2805,14 @@
           "at100": 0.53,
           "shape": 1.85,
           "greater": 1.798,
-          "legendary": 2.373
+          "legendary": 2.373,
+          "perSlot": {
+            "loot_sack": {
+              "at0": 0.1536,
+              "at100": 0.7004,
+              "shape": 1.85
+            }
+          }
         }
       ],
       "tags": [
@@ -2698,7 +2912,14 @@
           "at100": 0.1681,
           "shape": 2.5,
           "greater": 1.5,
-          "legendary": 1.75
+          "legendary": 1.75,
+          "perSlot": {
+            "loot_sack": {
+              "at0": 0.0546,
+              "at100": 0.2642,
+              "shape": 2.5
+            }
+          }
         }
       ],
       "tags": [
@@ -2778,6 +2999,699 @@
       ],
       "tags": [
         "focusCooldown"
+      ]
+    },
+    "base_living": {
+      "attribute": "the_vault:living",
+      "value": {
+        "flag": true
+      }
+    },
+    "trident_loyalty": {
+      "attribute": "the_vault:trident_loyalty",
+      "value": {
+        "min": 1,
+        "max": 1,
+        "step": 1
+      },
+      "numbers": [
+        {
+          "container": null,
+          "low": "min",
+          "high": "max",
+          "step": 1,
+          "kind": "curve",
+          "at0": 1.0,
+          "at100": 3.0,
+          "shape": 0.9
+        }
+      ]
+    },
+    "trident_riptide": {
+      "attribute": "the_vault:trident_riptide",
+      "value": {
+        "min": 1,
+        "max": 1,
+        "step": 1
+      },
+      "numbers": [
+        {
+          "container": null,
+          "low": "min",
+          "high": "max",
+          "step": 1,
+          "kind": "curve",
+          "at0": 1.0,
+          "at100": 3.0,
+          "shape": 0.9
+        }
+      ]
+    },
+    "base_channeling": {
+      "attribute": "the_vault:trident_channeling",
+      "value": {
+        "flag": true
+      }
+    },
+    "base_no_channeling": {
+      "attribute": "the_vault:trident_channeling",
+      "value": {
+        "flag": false
+      }
+    },
+    "mod_trident_windup": {
+      "attribute": "the_vault:trident_wind_up_percent",
+      "value": {
+        "min": 0.1,
+        "max": 0.2,
+        "step": 0.01
+      },
+      "numbers": [
+        {
+          "container": null,
+          "low": "min",
+          "high": "max",
+          "step": 0.01,
+          "kind": "curve",
+          "at0": 0.15000000000000002,
+          "at100": 0.45499999999999996,
+          "shape": 0.6,
+          "greater": 1.33,
+          "legendary": 1.879
+        }
+      ],
+      "tags": [
+        "focusWindUp"
+      ]
+    },
+    "mod_trident_channeling_chance": {
+      "attribute": "the_vault:trident_channeling_chance",
+      "value": {
+        "min": 0.1,
+        "max": 0.2,
+        "step": 0.01
+      },
+      "numbers": [
+        {
+          "container": null,
+          "low": "min",
+          "high": "max",
+          "step": 0.01,
+          "kind": "curve",
+          "at0": 0.15000000000000002,
+          "at100": 0.45499999999999996,
+          "shape": 0.6,
+          "greater": 1.495,
+          "legendary": 1.879
+        }
+      ],
+      "tags": [
+        "focusChannelingChance"
+      ]
+    },
+    "mod_damage_illagers": {
+      "attribute": "the_vault:damage_illagers",
+      "value": {
+        "min": 0.1,
+        "max": 0.25,
+        "step": 0.01
+      },
+      "numbers": [
+        {
+          "container": null,
+          "low": "min",
+          "high": "max",
+          "step": 0.01,
+          "kind": "curve",
+          "at0": 0.175,
+          "at100": 0.88,
+          "shape": 0.95,
+          "greater": 1.426,
+          "legendary": 1.994
+        }
+      ],
+      "tags": [
+        "focusDamageIllager"
+      ]
+    },
+    "mod_damage_spiders": {
+      "attribute": "the_vault:damage_spiders",
+      "value": {
+        "min": 0.1,
+        "max": 0.25,
+        "step": 0.01
+      },
+      "numbers": [
+        {
+          "container": null,
+          "low": "min",
+          "high": "max",
+          "step": 0.01,
+          "kind": "curve",
+          "at0": 0.175,
+          "at100": 0.88,
+          "shape": 0.95,
+          "greater": 1.426,
+          "legendary": 1.994
+        }
+      ],
+      "tags": [
+        "focusDamageSpiders",
+        "noLegendary"
+      ]
+    },
+    "mod_damage_undead": {
+      "attribute": "the_vault:damage_undead",
+      "value": {
+        "min": 0.1,
+        "max": 0.25,
+        "step": 0.01
+      },
+      "numbers": [
+        {
+          "container": null,
+          "low": "min",
+          "high": "max",
+          "step": 0.01,
+          "kind": "curve",
+          "at0": 0.175,
+          "at100": 0.88,
+          "shape": 0.95,
+          "greater": 1.426,
+          "legendary": 1.994
+        }
+      ],
+      "tags": [
+        "focusDamageUndead",
+        "noLegendary"
+      ]
+    },
+    "mod_damage_nether": {
+      "attribute": "the_vault:damage_nether",
+      "value": {
+        "min": 0.1,
+        "max": 0.25,
+        "step": 0.01
+      },
+      "numbers": [
+        {
+          "container": null,
+          "low": "min",
+          "high": "max",
+          "step": 0.01,
+          "kind": "curve",
+          "at0": 0.175,
+          "at100": 0.88,
+          "shape": 0.95,
+          "greater": 1.426,
+          "legendary": 1.994
+        }
+      ],
+      "tags": [
+        "focusDamageNether",
+        "noLegendary"
+      ]
+    },
+    "mod_echoing_chance": {
+      "attribute": "the_vault:echoing_chance",
+      "value": {
+        "min": 0.03,
+        "max": 0.06,
+        "step": 0.01
+      },
+      "numbers": [
+        {
+          "container": null,
+          "low": "min",
+          "high": "max",
+          "step": 0.01,
+          "kind": "curve",
+          "at0": 0.045,
+          "at100": 0.16,
+          "shape": 2.1,
+          "greater": 1.125,
+          "legendary": 1.281
+        }
+      ],
+      "tags": [
+        "focusEchoingChance"
+      ]
+    },
+    "mod_healing_cloud_when_hit": {
+      "attribute": "the_vault:effect_cloud_when_hit",
+      "value": {
+        "tooltipDisplayName": "Healing IV",
+        "potion": "minecraft:empty",
+        "additionalEffects": [
+          {
+            "effect": "minecraft:instant_health",
+            "duration": 20,
+            "amplifier": 1,
+            "showParticles": true,
+            "showIcon": true
+          }
+        ],
+        "duration": 200,
+        "radius": 5.0,
+        "color": 16150747,
+        "affectsOwner": true,
+        "triggerChance": 0.02
+      },
+      "tags": [
+        "focusHealingCloud"
+      ]
+    },
+    "mod_wither_cloud_when_hit": {
+      "attribute": "the_vault:effect_cloud_when_hit",
+      "value": {
+        "tooltipDisplayName": "Wither III+",
+        "potion": "minecraft:empty",
+        "additionalEffects": [
+          {
+            "effect": "minecraft:wither",
+            "duration": 80,
+            "amplifier": 12,
+            "showParticles": true,
+            "showIcon": true
+          }
+        ],
+        "duration": 5,
+        "radius": 24.0,
+        "color": 3812162,
+        "affectsOwner": false,
+        "triggerChance": 0.05
+      }
+    },
+    "mod_slowness_cloud_when_hit": {
+      "attribute": "the_vault:effect_cloud_when_hit",
+      "value": {
+        "tooltipDisplayName": "Slowness IV",
+        "potion": "minecraft:empty",
+        "additionalEffects": [
+          {
+            "effect": "minecraft:slowness",
+            "duration": 140,
+            "amplifier": 1,
+            "showParticles": true,
+            "showIcon": true
+          }
+        ],
+        "duration": 240,
+        "radius": 4.0,
+        "color": 7400423,
+        "affectsOwner": false,
+        "triggerChance": 0.05
+      },
+      "tags": [
+        "focusSlownessCloud"
+      ]
+    },
+    "mod_chilling_cloud_when_hit": {
+      "attribute": "the_vault:effect_cloud_when_hit",
+      "value": {
+        "tooltipDisplayName": "Chilling IV",
+        "potion": "minecraft:empty",
+        "additionalEffects": [
+          {
+            "effect": "the_vault:chilled",
+            "duration": 140,
+            "amplifier": 1,
+            "showParticles": true,
+            "showIcon": true
+          }
+        ],
+        "duration": 240,
+        "radius": 4.0,
+        "color": 3138042,
+        "affectsOwner": false,
+        "triggerChance": 0.05
+      },
+      "tags": [
+        "focusChillingCloud"
+      ]
+    },
+    "mod_effect_haste": {
+      "attribute": "the_vault:effect",
+      "value": {
+        "effectKey": "minecraft:haste",
+        "amplifier": 1
+      },
+      "steps": {
+        "key": "amplifier",
+        "bands": [
+          {
+            "fromLevel": 20,
+            "min": 1,
+            "max": 1
+          },
+          {
+            "fromLevel": 50,
+            "min": 2,
+            "max": 2
+          }
+        ],
+        "greaterBonus": 0,
+        "legendaryBonus": 0
+      },
+      "tags": [
+        "noLegendary"
+      ]
+    },
+    "mod_immunity_weakness": {
+      "attribute": "the_vault:effect_immunity",
+      "value": {
+        "registryKey": "minecraft:weakness"
+      }
+    },
+    "mod_immunity_wither": {
+      "attribute": "the_vault:effect_immunity",
+      "value": {
+        "registryKey": "minecraft:wither"
+      }
+    },
+    "mod_immunity_hunger": {
+      "attribute": "the_vault:effect_immunity",
+      "value": {
+        "registryKey": "minecraft:hunger"
+      }
+    },
+    "mod_immunity_slowness": {
+      "attribute": "the_vault:effect_immunity",
+      "value": {
+        "registryKey": "minecraft:slowness"
+      }
+    },
+    "mod_immunity_fatigue": {
+      "attribute": "the_vault:effect_immunity",
+      "value": {
+        "registryKey": "minecraft:mining_fatigue"
+      }
+    },
+    "mod_immunity_poison": {
+      "attribute": "the_vault:effect_immunity",
+      "value": {
+        "registryKey": "minecraft:poison"
+      }
+    },
+    "mod_immunity_time": {
+      "attribute": "the_vault:effect_immunity",
+      "value": {
+        "registryKey": "the_vault:time_acceleration"
+      }
+    },
+    "potion_effect_plush_nv": {
+      "attribute": "the_vault:effect",
+      "value": {
+        "effectKey": "minecraft:night_vision",
+        "amplifier": 1
+      },
+      "steps": {
+        "key": "amplifier",
+        "bands": [
+          {
+            "fromLevel": 0,
+            "min": 1,
+            "max": 1
+          }
+        ],
+        "greaterBonus": 0,
+        "legendaryBonus": 0
+      }
+    },
+    "potion_effect_plush_luck": {
+      "attribute": "the_vault:effect",
+      "value": {
+        "effectKey": "minecraft:luck",
+        "amplifier": 1
+      },
+      "steps": {
+        "key": "amplifier",
+        "bands": [
+          {
+            "fromLevel": 0,
+            "min": 1,
+            "max": 1
+          }
+        ],
+        "greaterBonus": 0,
+        "legendaryBonus": 0
+      }
+    },
+    "potion_effect_plush_sf": {
+      "attribute": "the_vault:effect",
+      "value": {
+        "effectKey": "minecraft:slow_falling",
+        "amplifier": 1
+      },
+      "steps": {
+        "key": "amplifier",
+        "bands": [
+          {
+            "fromLevel": 0,
+            "min": 1,
+            "max": 1
+          }
+        ],
+        "greaterBonus": 0,
+        "legendaryBonus": 0
+      }
+    },
+    "potion_effect_plush_cl": {
+      "attribute": "the_vault:effect",
+      "value": {
+        "effectKey": "alexsmobs:clinging",
+        "amplifier": 1
+      },
+      "steps": {
+        "key": "amplifier",
+        "bands": [
+          {
+            "fromLevel": 0,
+            "min": 1,
+            "max": 1
+          }
+        ],
+        "greaterBonus": 0,
+        "legendaryBonus": 0
+      }
+    },
+    "potion_effect_plush_jb": {
+      "attribute": "the_vault:effect",
+      "value": {
+        "effectKey": "minecraft:jump_boost",
+        "amplifier": 2
+      },
+      "steps": {
+        "key": "amplifier",
+        "bands": [
+          {
+            "fromLevel": 0,
+            "min": 2,
+            "max": 2
+          },
+          {
+            "fromLevel": 65,
+            "min": 3,
+            "max": 3
+          },
+          {
+            "fromLevel": 80,
+            "min": 4,
+            "max": 4
+          }
+        ],
+        "greaterBonus": 0,
+        "legendaryBonus": 0
+      }
+    },
+    "potion_effect_plush_explosion": {
+      "attribute": "the_vault:effect",
+      "value": {
+        "effectKey": "cofh_core:explosion_resistance",
+        "amplifier": 4
+      },
+      "steps": {
+        "key": "amplifier",
+        "bands": [
+          {
+            "fromLevel": 0,
+            "min": 4,
+            "max": 4
+          },
+          {
+            "fromLevel": 40,
+            "min": 8,
+            "max": 8
+          },
+          {
+            "fromLevel": 65,
+            "min": 10,
+            "max": 10
+          }
+        ],
+        "greaterBonus": 0,
+        "legendaryBonus": 0
+      }
+    },
+    "potion_effect_plush_breathing": {
+      "attribute": "the_vault:effect",
+      "value": {
+        "effectKey": "minecraft:water_breathing",
+        "amplifier": 1
+      },
+      "steps": {
+        "key": "amplifier",
+        "bands": [
+          {
+            "fromLevel": 0,
+            "min": 1,
+            "max": 1
+          }
+        ],
+        "greaterBonus": 0,
+        "legendaryBonus": 0
+      }
+    },
+    "potion_effect_plush_saturation": {
+      "attribute": "the_vault:effect",
+      "value": {
+        "effectKey": "minecraft:saturation",
+        "amplifier": 1
+      },
+      "steps": {
+        "key": "amplifier",
+        "bands": [
+          {
+            "fromLevel": 0,
+            "min": 1,
+            "max": 2
+          }
+        ],
+        "greaterBonus": 0,
+        "legendaryBonus": 0
+      }
+    },
+    "fireimmunity": {
+      "attribute": "the_vault:fire_immunity",
+      "value": {
+        "flag": true
+      }
+    },
+    "base_critical_hit_mitigation": {
+      "attribute": "the_vault:critical_hit_mitigation",
+      "value": {
+        "min": 0.05,
+        "max": 0.15,
+        "step": 0.01
+      },
+      "numbers": [
+        {
+          "container": null,
+          "low": "min",
+          "high": "max",
+          "step": 0.01,
+          "kind": "curve",
+          "at0": 0.1,
+          "at100": 0.355,
+          "shape": 1.05,
+          "greater": 1.197,
+          "legendary": 1.324
+        }
+      ]
+    },
+    "base_velocity": {
+      "attribute": "the_vault:velocity",
+      "value": {
+        "min": 0.01,
+        "max": 0.03,
+        "step": 0.01
+      },
+      "numbers": [
+        {
+          "container": null,
+          "low": "min",
+          "high": "max",
+          "step": 0.01,
+          "kind": "curve",
+          "at0": 0.02,
+          "at100": 0.07500000000000001,
+          "shape": 0.7
+        }
+      ]
+    },
+    "mod_piercing": {
+      "attribute": "the_vault:piercing",
+      "value": {
+        "min": 1,
+        "max": 1,
+        "step": 1
+      },
+      "numbers": [
+        {
+          "container": null,
+          "low": "min",
+          "high": "max",
+          "step": 1,
+          "kind": "curve",
+          "at0": 1.0,
+          "at100": 5.0,
+          "shape": 0.75,
+          "greater": 1.2,
+          "legendary": 1.4
+        }
+      ],
+      "tags": [
+        "focusPiercing"
+      ]
+    },
+    "mod_returning_damage": {
+      "attribute": "the_vault:returning_damage",
+      "value": {
+        "min": 0.2,
+        "max": 0.3,
+        "step": 0.01
+      },
+      "numbers": [
+        {
+          "container": null,
+          "low": "min",
+          "high": "max",
+          "step": 0.01,
+          "kind": "curve",
+          "at0": 0.25,
+          "at100": 0.605,
+          "shape": 0.55,
+          "greater": 1.165,
+          "legendary": 1.446
+        }
+      ],
+      "tags": [
+        "focusReturnDamage"
+      ]
+    },
+    "mod_on_hit_ricochet": {
+      "attribute": "the_vault:ricochet",
+      "value": {
+        "min": 2,
+        "max": 3,
+        "step": 1
+      },
+      "numbers": [
+        {
+          "container": null,
+          "low": "min",
+          "high": "max",
+          "step": 1,
+          "kind": "curve",
+          "at0": 2.5,
+          "at100": 5.0,
+          "shape": 1.05,
+          "greater": 1.2,
+          "legendary": 1.6
+        }
+      ],
+      "tags": [
+        "focusChaining"
       ]
     }
   }
