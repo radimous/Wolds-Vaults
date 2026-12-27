@@ -941,6 +941,10 @@ file = "config/the_vault/gear_modifiers/magnet_mythic.json"
 hash = "18cc3ef797e16930ce5b78e8fe6dbf701057a18edccb86875b9c663fadcddcfc"
 
 [[files]]
+file = "config/the_vault/gear_modifiers/map.json"
+hash = "1fa5581dac8c2142cb30e4fca4a2f081c8d0ed97188207da912a265ec0fdb15a"
+
+[[files]]
 file = "config/the_vault/gear_modifiers/map_1.json"
 hash = "2c453d2e30254fa388a8040c7d99a0b5c3c70d7fa03601b6939fdee8945fa274"
 
@@ -16746,7 +16750,7 @@ hash = "1e9c5520631e2029be9b1c320e69076e95278a810c1da410bff6c6356c17bed9"
 
 [[files]]
 file = "config/the_vault/researches.json"
-hash = "7482c2947c65cf95b4ce0fe8befa9612638689fa1ecdcf5c838527702b9e34ac"
+hash = "4a95fb75881fa8d90d07aabd3d2a15770afa4d7a8c47146be7a55088515128b5"
 
 [[files]]
 file = "config/the_vault/researches_groups.json"
@@ -17146,7 +17150,7 @@ hash = "ffa81cda7e7945d9a44f1e3817fa9ee7f0cae35d7e1674505c37fe42a6c6147c"
 
 [[files]]
 file = "config/the_vault/vault_modifiers.json"
-hash = "28657f3fece2c9ffb0035421735c239b36229087a9c7a582f9f3f91b1487bf96"
+hash = "607ed99b0d60dd1da76824fa72ce651e9c98cd352d9ee8dc41179971410c4899"
 
 [[files]]
 file = "config/the_vault/vault_necklace.json"
@@ -17246,7 +17250,7 @@ hash = "ed7e5128fbcba07f2863e03cfccc1961fa0749bbecb78796194f96786154ef0f"
 
 [[files]]
 file = "config/the_vault/void_crucible/dungeon_rooms.json"
-hash = "dea94ec46d8fe8bd604bd89ae688b8333c9b72763caed19c477f43d98b7498ca"
+hash = "060075284f305ad9eb2b0bc61800f3b7f09c714ea575b71cf8db2e21374236fd"
 
 [[files]]
 file = "config/the_vault/void_crucible/etching_vendor1.json"
@@ -17274,7 +17278,7 @@ hash = "68b262aaae5e9d6eb75f1021931b83b30681973574b3bd1c0dab54453b5409d4"
 
 [[files]]
 file = "config/the_vault/void_crucible/labyrinth.json"
-hash = "c37fe44ca9c788ac737383dd6a40d2eb1e74b01a4aac2f35818df84c4f973bb8"
+hash = "6c6b157760c4c40c2f7cebb8fc37dff2d970a36e5a48e4d0394614b1c6ae9e3d"
 
 [[files]]
 file = "config/the_vault/void_crucible/larimar_cave.json"
@@ -17314,7 +17318,7 @@ hash = "df6eabb799494c969b4b3d36fe754bfffd195ae81c8de9b1485463b416403908"
 
 [[files]]
 file = "config/the_vault/void_crucible/pirate_cave1.json"
-hash = "9f1dd1e6a12d7bad6abfde0ba43f9fee516200d3e92bfcdcf2178c44d1c66157"
+hash = "1a694abdbf0d84efe4ad27a06817473d555bef9d20551a388bc79837f9539f6a"
 
 [[files]]
 file = "config/the_vault/void_crucible/pixel.json"
@@ -17330,11 +17334,11 @@ hash = "28435a5ee4feff76e7664c6ff46105da0475789303329b65a4db2b705018519f"
 
 [[files]]
 file = "config/the_vault/void_crucible/raid.json"
-hash = "37402a86eaa8668a331595cc25c7f3e67209435cae5c24b57b87df50d6bfcc35"
+hash = "7b66d76318aa52fccfcae25bea7200c922de0a21c55e526e4599f983c7c3ef04"
 
 [[files]]
 file = "config/the_vault/void_crucible/raid1_old.json"
-hash = "f56490e529fcd1b77f62e28259d7a9440b2b68276a5975716da2ee7e8ee593f1"
+hash = "6257a521bca0d26c9e764536b11a42092e42b3893ec3746ad53a359d35ce0bcd"
 
 [[files]]
 file = "config/the_vault/void_crucible/treasure_room.json"
@@ -17374,7 +17378,7 @@ hash = "36b8a2efcac8437c7898cff894b97a621af5a2e776afcba6d4c6d2ce7b09e13b"
 
 [[files]]
 file = "config/the_vault/void_crucible/wold_graveyard1.json"
-hash = "66460e1f8721a1d599303527639face49d55be848d7a215b30776a2033c8116a"
+hash = "488c2a2f7797daa41d5bd0d9e0313df5d1a2625f25369c8b309ef81138e7f084"
 
 [[files]]
 file = "config/the_vault/void_crucible/woldian_garden.json"
@@ -17390,7 +17394,7 @@ hash = "3ac78c90df0416133dc98d20a9f60002ab62a0a2571c04a44968c616d3914f2d"
 
 [[files]]
 file = "config/the_vault/void_crucible/zombie_dungeon_jgrade.json"
-hash = "10940760b6c58c82f2d8d686c92b7b2b8962bf7c780233215280f81004a80b84"
+hash = "964011df95844c6fef18ec217c9b9326dc1b2984e26510b793c892a5ae58088d"
 
 [[files]]
 file = "config/the_vault/void_orb.json"
@@ -24366,11 +24370,6 @@ hash = "f81ecf36166b015368af6f34313e186c8c1aefea4e0c1d3ed3eb88951a16cdba"
 metafile = true
 
 [[files]]
-file = "mods/ispawner.pw.toml"
-hash = "1e958632c674d6696aab37a225d9c8494ae86295d8ff7ab46f8fa55eef41e4d9"
-metafile = true
-
-[[files]]
 file = "mods/item-borders.pw.toml"
 hash = "c2ee69a0c8c6cc922ad44519d72af2b8cc17df5aef1f31f3f340b17406467cfa"
 metafile = true
@@ -27215,7 +27214,7 @@ metafile = true
 
 [[files]]
 file = "scripts/00_remove_recipes.zs"
-hash = "66cfc8af0d6acd14ab4e56fd56a127ea0951f593c8660c5554de3c41657fa8ee"
+hash = "9814982fb940306f7d48321357d2d820cce7c7a5a3e49d0ea309198dfe03c018"
 
 [[files]]
 file = "scripts/Backpacks.zs"
@@ -27235,7 +27234,7 @@ hash = "3d3381abe9f1b19a315eb1b3c7826d34cf4056c8635b1f2fd8fe803ead31c711"
 
 [[files]]
 file = "scripts/Cagerium.zs"
-hash = "67c615fe185763c4d23f912503300f94eb38a8c03190ee3de763704858e65bc4"
+hash = "b60e81760c9e945121892f0c08ed27c04672f3c8ff6a931ae23ce7665a7ed729"
 
 [[files]]
 file = "scripts/CollosalChests.zs"
@@ -27339,7 +27338,7 @@ hash = "3d6666340bca822bc15ffcacee64ceede82daca3057142e68e4af4d63923ebfd"
 
 [[files]]
 file = "scripts/Vanilla.zs"
-hash = "4a6c28a278610447ddda93f1c1a52767250c1e791ae9ad0dfdc4f8d78edbda3b"
+hash = "9a0b62db7e825f6796cbf2a4c6a3d26eb76a62ebe089ee7e6475d7cde26ad3dd"
 
 [[files]]
 file = "scripts/VaultStuff.zs"
