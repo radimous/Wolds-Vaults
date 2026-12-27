@@ -4,7 +4,7 @@
       "type": "weighted_target",
       "target": "minecraft:coal_ore",
       "output": {
-        "ispawner:spawner": 4,
+        "ispawner:spawner{ Manager: { SpawnTimer: 0 } }": 4,
         "minecraft:air": 6
       }
     },

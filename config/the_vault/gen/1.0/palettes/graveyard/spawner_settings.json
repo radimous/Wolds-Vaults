@@ -4,7 +4,7 @@
       "type": "weighted_target",
       "target": "minecraft:deepslate_diamond_ore",
       "output": {
-        "ispawner:spawner": 6,
+        "ispawner:spawner{ Manager: { SpawnTimer: 0 } }": 6,
         "minecraft:air": 4
       }
     },

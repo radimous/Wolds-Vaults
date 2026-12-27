@@ -4,7 +4,7 @@
       "type": "weighted_target",
       "target": "minecraft:deepslate_coal_ore",
       "output": {
-        "ispawner:spawner": 10,
+        "ispawner:spawner{ Manager: { SpawnTimer: 0 } }": 10,
         "minecraft:air": 2
       }
     },
