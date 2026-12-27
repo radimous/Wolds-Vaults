@@ -48,7 +48,7 @@ craftingTable.addShaped("goldenapple", <item:minecraft:golden_apple>, [
 ]);
 
 
-craftingTable.addShaped("cage_dust", <item:ispawner:cage_dust>, [
+craftingTable.addShaped("cage_dust", <item:the_vault:cage_dust>, [
     [<item:minecraft:air>, <item:the_vault:gem_painite>, <item:minecraft:air>],
     [<item:the_vault:gem_painite>, <item:the_vault:chromatic_steel_ingot>, <item:the_vault:gem_painite>],
     [<item:minecraft:air>, <item:the_vault:gem_painite>, <item:minecraft:air>]

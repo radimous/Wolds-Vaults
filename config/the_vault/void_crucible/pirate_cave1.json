@@ -39,7 +39,7 @@
     "chipped:gold_block_12",
     "mcwlights:rustic_torch",
     "supplementaries:wall_lantern",
-    "ispawner:spawner",
+    "the_vault:vault_spawner",
     "auxiliaryblocks:light_gray_plastic"
   ]
 }

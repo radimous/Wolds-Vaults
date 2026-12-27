@@ -43,7 +43,7 @@
     "create:andesite_pillar",
     "minecraft:tripwire_hook",
     "supplementaries:sconce_wall",
-    "ispawner:spawner",
+    "the_vault:vault_spawner",
     "architects_palette:spruce_boards",
     "minecraft:nether_wart_block",
     "supplementaries:hanging_sign_jungle",

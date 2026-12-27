@@ -931,29 +931,6 @@
     },
     {
       "modIds": [
-        "ispawner"
-      ],
-      "restrictions": {
-        "restricts": {
-          "HITTABILITY": false,
-          "BLOCK_INTERACTABILITY": true,
-          "USABILITY": true,
-          "CRAFTABILITY": true,
-          "ENTITY_INTERACTABILITY": false
-        }
-      },
-      "name": "Mob Spawners",
-      "cost": 3,
-      "usesKnowledge": true,
-      "discoversModels": [
-        "the_vault:gear/armor/zombie/helmet",
-        "the_vault:gear/armor/zombie/chestplate",
-        "the_vault:gear/armor/zombie/leggings",
-        "the_vault:gear/armor/zombie/boots"
-      ]
-    },
-    {
-      "modIds": [
         "botania"
       ],
       "restrictions": {
@@ -1279,6 +1256,49 @@
     }
   ],
   "CUSTOM_RESEARCHES": [
+    {
+      "itemRestrictions": {
+        "the_vault:survival_spawner": {
+          "restricts": {
+            "HITTABILITY": false,
+            "USABILITY": true,
+            "CRAFTABILITY": true
+          }
+        },
+        "the_vault:cage_dust": {
+          "restricts": {
+            "HITTABILITY": false,
+            "USABILITY": true,
+            "CRAFTABILITY": true
+          }
+        },
+        "the_vault:cage_piece": {
+          "restricts": {
+            "HITTABILITY": false,
+            "USABILITY": true,
+            "CRAFTABILITY": true
+          }
+        }
+      },
+      "blockRestrictions": {
+        "the_vault:survival_spawner": {
+          "restricts": {
+            "HITTABILITY": false,
+            "BLOCK_INTERACTABILITY": true
+          }
+        }
+      },
+      "entityRestrictions": {},
+      "name": "Mob Spawners",
+      "cost": 3,
+      "usesKnowledge": true,
+      "discoversModels": [
+        "the_vault:gear/armor/zombie/helmet",
+        "the_vault:gear/armor/zombie/chestplate",
+        "the_vault:gear/armor/zombie/leggings",
+        "the_vault:gear/armor/zombie/boots"
+      ]
+    },
     {
       "itemRestrictions": {
         "woldsvaults:mod_box_workstation": {
