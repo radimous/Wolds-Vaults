@@ -5,6 +5,10 @@ file = ".envrc"
 hash = "5aa3cd865fb13cb88c1d749614b53120a92d16a922fe89a3009b0552097926a0"
 
 [[files]]
+file = ".github/ISSUE_TEMPLATE/bug-report.md"
+hash = "47406ef5a512c7ab8f4f8c28ef6b0f641eff75f751f3200b56c06caffdec5055"
+
+[[files]]
 file = ".onedev-buildspec.yml"
 hash = "ec9e1b27829437eb8d17578403c9b5db2dd32e4e624c3b0be2bb433e37eaed1a"
 
@@ -138,35 +142,35 @@ hash = "fcfd3bfb9eb16c7b29ef4b68893582f459dac12f3a87ea4f03a99d09c2c8706d"
 
 [[files]]
 file = "config/ftbquests/quests/chapter_groups.snbt"
-hash = "9aa4c603140b4bc432fc92bc7c7e4f0a4694858ea1a52dbf585d7b755b9087ec"
+hash = "9988a749b79d65db96a4b2ae3c84e68d144af5bcb7369316543cb0f76339698b"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/0_salutations.snbt"
-hash = "cd6484c4f2e92aee32a8f2e69377da09b415662de99d96a73bcebe390698ba42"
+hash = "c5ef55fcb311865a627c513c5755eb7afe26b12b1053cf708ffe7c6449f0a508"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/1_starting_out.snbt"
-hash = "1f541f16254a7a77b9eaf86d1145f05ad3300740402d092131d4e07871c3c5f9"
+hash = "ade4a4720bff3221596a6b126c0f5e58595f61c5950bc1e70376517e25207a74"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/2_gaining_a_foothold.snbt"
-hash = "7ca7a7c579dd5bef5ab894ba4e5c4c7c8e7252bafe6e7cf2dbfb20ab9ea8ef11"
+hash = "8b2054f30025b299098742b9c84108976defdcb29e6f58e550ebff83cacefb64"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/3_getting_halfway_there.snbt"
-hash = "6ffe6a47eb41a23f02e37ddbe0dcacab38a13f7967e87962ef50cfd537eae01d"
+hash = "81329655b0139100b11ee7b888f9387b713fe27e421df9436ee9192adf5a57ee"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/4_a_challenge_to_the_end.snbt"
-hash = "db37579b979af7d1150b9315a28260416aa386bcb80ae4b6556f1fc093463bfa"
+hash = "ee88b5abf7a97e239aa873ed4111557796d0cae74e8d2ff7a0b70c5677e551a9"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/5_getting_greedy.snbt"
-hash = "a1dd681e364580e058ae298569e42dc2c2b2c97037ab12459d99100fc2003848"
+hash = "2ec65487ba619b29030a34ece15cec12b8a06885ac0cd5937b6b82cc8167588b"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/applied_energistics_2.snbt"
-hash = "9a7a94a93b603a1ecc55e37d5aaf341457bc847a8138adb451b075b218da7390"
+hash = "3ac00d493dd9a18622b715281ea9875eee6adcea36d43034c6f791e36a4eef4a"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/ars_nouveau.snbt"
@@ -186,7 +190,7 @@ hash = "583628444ba4f71429bf2a363bf2467058d3473a06ea7794ad7042beeca4bd0a"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/industrial_foregoing.snbt"
-hash = "02fdb285a7e1a08c09a6d89d17a78e9638d81171df7917e8ddbd83c69cc68659"
+hash = "d77f108fb433d4562e282c2b9b1d6807e11bb49bd265fbd5e364ff6ec2272e4c"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/mekanism.snbt"
@@ -206,7 +210,7 @@ hash = "946037ca7c7f03111f1e763f56c53eb4eefafa97e334f7082a5f2c22922d3061"
 
 [[files]]
 file = "config/ftbquests/quests/data.snbt"
-hash = "348b3cd18409791a1080a280e4757c7e0fa439366c9d511ae82258b32bfdbecf"
+hash = "e5833c9120463cf7ad217bd536c7844d31d8bc47044639c692da8d52f6875cf7"
 
 [[files]]
 file = "config/ftbquests/quests/reward_tables/ae2_basic_reward_table.snbt"
@@ -222,11 +226,11 @@ hash = "3614363c5e469ff7fcb1dcb9f24340226ad812b8dd1522badf77f6acccb61215"
 
 [[files]]
 file = "config/ftbquests/quests/reward_tables/basic_vault_mainhands.snbt"
-hash = "dfa30c182b794e443263839f695c8cd1d36f203346370faddc1b540fa4168b41"
+hash = "8a67c985cbd70fe4e8058e6f64a00a9523438dbb8823d571eb65e9fd812093de"
 
 [[files]]
 file = "config/ftbquests/quests/reward_tables/basic_vault_offhands.snbt"
-hash = "a6ec39d2df92748b8f585ffcded34ee87fbf052382f95cfcffcca0c728ef1502"
+hash = "1ada065486cfcdcc85cff711b50153659e2bcfdf25cd09ed893028f4b25fa97b"
 
 [[files]]
 file = "config/ftbquests/quests/reward_tables/botania_flowers.snbt"
@@ -25624,7 +25628,7 @@ metafile = true
 
 [[files]]
 file = "mods/wolds-vaults-official-mod.pw.toml"
-hash = "f9985303745e7b901a8a7ce2d367e1ca883f8b34715ebde87c624bcbd41f5e50"
+hash = "fd748f89174793c3eb12b3e3b75a32d9b1d2f58dd5dfe7ff3f0a776ea0899c99"
 metafile = true
 
 [[files]]

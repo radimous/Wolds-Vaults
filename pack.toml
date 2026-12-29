@@ -1,12 +1,12 @@
 name = "Wold's Vaults"
 author = "iwolfking"
-version = "0.35.4"
+version = "0.35.4a"
 pack-format = "packwiz:1.1.0"
 
 [index]
 file = "index.toml"
 hash-format = "sha256"
-hash = "cefe6e4beafb2d7aa6f3cccd5684c2e41bc5c69fe64bf1f8ad8ccac4674a6c18"
+hash = "15d634cbbc22290620f6f8f79801e81f448914ce1be8278ab608a19e331a8689"
 
 [versions]
 forge = "40.3.11"

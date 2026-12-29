@@ -1,13 +1,13 @@
 name = "Wold's Vaults Tweaks and Compat"
-filename = "wolds-vaults-official-mod-0.35.12.jar"
+filename = "wolds-vaults-official-mod-0.35.14.jar"
 side = "both"
 
 [download]
 hash-format = "sha1"
-hash = "936f4141969cfa22df288b4ce8ce6c3ea1e2f556"
+hash = "7295d4c127837d562a4e366b9b00720efdcbf90a"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 10564675
+file-id = 10703686
 project-id = 958799
