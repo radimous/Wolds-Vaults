@@ -215,7 +215,8 @@
       "periodTicks": 0,
       "chargeTicks": 0,
       "cooldownTicks": 0,
-      "weight": 2
+      "weight": 2,
+      "inDungeons": true
     },
     "healing": {
       "enabled": true,
@@ -226,7 +227,8 @@
       "periodTicks": 0,
       "chargeTicks": 0,
       "cooldownTicks": 0,
-      "weight": 4
+      "weight": 4,
+      "inDungeons": true
     },
     "speed": {
       "enabled": true,
@@ -237,7 +239,8 @@
       "periodTicks": 0,
       "chargeTicks": 0,
       "cooldownTicks": 0,
-      "weight": 4
+      "weight": 4,
+      "inDungeons": true
     },
     "damage": {
       "enabled": true,
@@ -248,7 +251,8 @@
       "periodTicks": 0,
       "chargeTicks": 0,
       "cooldownTicks": 0,
-      "weight": 4
+      "weight": 4,
+      "inDungeons": true
     },
     "aegis": {
       "enabled": true,
@@ -259,7 +263,8 @@
       "periodTicks": 0,
       "chargeTicks": 0,
       "cooldownTicks": 0,
-      "weight": 4
+      "weight": 4,
+      "inDungeons": true
     },
     "poisonous": {
       "enabled": true,
@@ -270,7 +275,8 @@
       "periodTicks": 0,
       "chargeTicks": 0,
       "cooldownTicks": 0,
-      "weight": 4
+      "weight": 4,
+      "inDungeons": true
     },
     "chilling": {
       "enabled": true,
@@ -281,7 +287,8 @@
       "periodTicks": 0,
       "chargeTicks": 0,
       "cooldownTicks": 0,
-      "weight": 4
+      "weight": 4,
+      "inDungeons": true
     },
     "mana_steal": {
       "enabled": true,
@@ -292,7 +299,8 @@
       "periodTicks": 0,
       "chargeTicks": 0,
       "cooldownTicks": 0,
-      "weight": 4
+      "weight": 4,
+      "inDungeons": true
     },
     "blast_wave": {
       "enabled": true,
@@ -303,7 +311,8 @@
       "periodTicks": 160,
       "chargeTicks": 40,
       "cooldownTicks": 0,
-      "weight": 4
+      "weight": 4,
+      "inDungeons": false
     },
     "reflect": {
       "enabled": true,
@@ -314,7 +323,8 @@
       "periodTicks": 0,
       "chargeTicks": 0,
       "cooldownTicks": 20,
-      "weight": 4
+      "weight": 4,
+      "inDungeons": true
     }
   },
   "onHits": {

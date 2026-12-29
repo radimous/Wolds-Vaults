@@ -180,7 +180,31 @@
       },
       "uniqueId": "the_vault:stormcrown"
     },
-
+    {
+      "title": {
+        "description": {
+          "text": "The Castle",
+          "color": "#7D520E"
+        }
+      },
+      "description": {
+        "description": [
+          {
+            "text": "Stand your ground and become the fortress. The Castle builds Bastion while you remain still, reducing final damage taken and knocking back direct attackers.",
+            "color": "$text"
+          },
+          {
+            "text": "\n\nDrops in: ",
+            "color": "$text"
+          },
+          {
+            "text": "Raid Vaults",
+            "color": "#7D520E"
+          }
+        ]
+      },
+      "uniqueId": "the_vault:castle"
+    },
     {
       "title": {
         "description": {
@@ -213,31 +237,6 @@
         ]
       },
       "uniqueId": "the_vault:crystalplate"
-    },
-    {
-      "title": {
-        "description": {
-          "text": "The Castle",
-          "color": "#7D520E"
-        }
-      },
-      "description": {
-        "description": [
-          {
-            "text": "Stand your ground and become the fortress. The Castle builds Bastion while you remain still, reducing final damage taken and knocking back direct attackers.",
-            "color": "$text"
-          },
-          {
-            "text": "\n\nDrops in: ",
-            "color": "$text"
-          },
-          {
-            "text": "Raid Vaults",
-            "color": "#7D520E"
-          }
-        ]
-      },
-      "uniqueId": "the_vault:castle"
     },
     {
       "title": {
@@ -323,7 +322,39 @@
       "uniqueId": "the_vault:vitalis",
       "isNewInUpdate": true
     },
-
+    {
+      "title": {
+        "description": {
+          "text": "The Sweetheart",
+          "color": "#7D520E"
+        }
+      },
+      "description": {
+        "description": [
+          {
+            "text": "Healing that would overflow ",
+            "color": "$text"
+          },
+          {
+            "text": "The Sweetheart",
+            "color": "#7D520E"
+          },
+          {
+            "text": "'s wearer becomes golden absorption hearts instead.",
+            "color": "$text"
+          },
+          {
+            "text": "\n\nDrops in: ",
+            "color": "$text"
+          },
+          {
+            "text": "Memory Room",
+            "color": "#7D520E"
+          }
+        ]
+      },
+      "uniqueId": "the_vault:sweetheart"
+    },
     {
       "title": {
         "description": {
@@ -382,7 +413,6 @@
       },
       "uniqueId": "the_vault:swarmwalkers"
     },
-
     {
       "title": {
         "description": {
@@ -441,7 +471,32 @@
       },
       "uniqueId": "the_vault:frostguards"
     },
-
+    {
+      "title": {
+        "description": {
+          "text": "Hushsteps",
+          "color": "#7D520E"
+        }
+      },
+      "description": {
+        "description": [
+          {
+            "text": "Soft boots made for sneaking past the Watchers. Hits from behind land harder.",
+            "color": "$text"
+          },
+          {
+            "text": "\n\nDrops in: ",
+            "color": "$text"
+          },
+          {
+            "text": "Temple Room",
+            "color": "#7D520E"
+          }
+        ]
+      },
+      "uniqueId": "the_vault:hushsteps",
+      "isNewInUpdate": true
+    },
     {
       "title": {
         "description": {
@@ -474,105 +529,6 @@
         ]
       },
       "uniqueId": "the_vault:iskallibur"
-    },
-    {
-      "title": {
-        "description": {
-          "text": "Tempest Blade",
-          "color": "#7D520E"
-        }
-      },
-      "description": {
-        "description": [
-          {
-            "text": "The ",
-            "color": "$text"
-          },
-          {
-            "text": "Tempest Blade",
-            "color": "#7D520E"
-          },
-          {
-            "text": " can stir up all three clouds: Healing, Poison and Chilling. Standing inside any of them restores your mana.",
-            "color": "$text"
-          },
-          {
-            "text": "\n\nDrops in: ",
-            "color": "$text"
-          },
-          {
-            "text": "The Laboratory",
-            "color": "#7D520E"
-          }
-        ]
-      },
-      "uniqueId": "the_vault:tempest_blade"
-    },
-    {
-      "title": {
-        "description": {
-          "text": "Crystal Double Blade",
-          "color": "#7D520E"
-        }
-      },
-      "description": {
-        "description": [
-          {
-            "text": "The ",
-            "color": "$text"
-          },
-          {
-            "text": "Crystal Double Blade",
-            "color": "#7D520E"
-          },
-          {
-            "text": " turns your Ability Power into extra damage on every melee hit, so spellcasters can fight up close.",
-            "color": "$text"
-          },
-          {
-            "text": "\n\nDrops in: ",
-            "color": "$text"
-          },
-          {
-            "text": "X-Mark Room",
-            "color": "#7D520E"
-          }
-        ]
-      },
-      "uniqueId": "the_vault:crystal_double_blade"
-    },
-    {
-      "title": {
-        "description": {
-          "text": "The Sweetheart",
-          "color": "#7D520E"
-        }
-      },
-      "description": {
-        "description": [
-          {
-            "text": "Healing that would overflow ",
-            "color": "$text"
-          },
-          {
-            "text": "The Sweetheart",
-            "color": "#7D520E"
-          },
-          {
-            "text": "'s wearer becomes golden absorption hearts instead.",
-            "color": "$text"
-          },
-          {
-            "text": "\n\nDrops in: ",
-            "color": "$text"
-          },
-          {
-            "text": "Memory Room",
-            "color": "#7D520E"
-          }
-        ]
-      },
-      "uniqueId": "the_vault:sweetheart"
     },
     {
       "title": {
@@ -648,7 +604,72 @@
       },
       "uniqueId": "the_vault:honey_stick"
     },
-
+    {
+      "title": {
+        "description": {
+          "text": "Tempest Blade",
+          "color": "#7D520E"
+        }
+      },
+      "description": {
+        "description": [
+          {
+            "text": "The ",
+            "color": "$text"
+          },
+          {
+            "text": "Tempest Blade",
+            "color": "#7D520E"
+          },
+          {
+            "text": " can stir up all three clouds: Healing, Poison and Chilling. Standing inside any of them restores your mana.",
+            "color": "$text"
+          },
+          {
+            "text": "\n\nDrops in: ",
+            "color": "$text"
+          },
+          {
+            "text": "The Laboratory",
+            "color": "#7D520E"
+          }
+        ]
+      },
+      "uniqueId": "the_vault:tempest_blade"
+    },
+    {
+      "title": {
+        "description": {
+          "text": "Crystal Double Blade",
+          "color": "#7D520E"
+        }
+      },
+      "description": {
+        "description": [
+          {
+            "text": "The ",
+            "color": "$text"
+          },
+          {
+            "text": "Crystal Double Blade",
+            "color": "#7D520E"
+          },
+          {
+            "text": " turns your Ability Power into extra damage on every melee hit, so spellcasters can fight up close.",
+            "color": "$text"
+          },
+          {
+            "text": "\n\nDrops in: ",
+            "color": "$text"
+          },
+          {
+            "text": "X-Mark Room",
+            "color": "#7D520E"
+          }
+        ]
+      },
+      "uniqueId": "the_vault:crystal_double_blade"
+    },
     {
       "title": {
         "description": {
@@ -701,7 +722,32 @@
       "uniqueId": "the_vault:starforge",
       "isNewInUpdate": true
     },
-
+    {
+      "title": {
+        "description": {
+          "text": "The Last Torch",
+          "color": "#7D520E"
+        }
+      },
+      "description": {
+        "description": [
+          {
+            "text": "The last of the altar torches, still burning. Fully charged hits set mobs Burning.",
+            "color": "$text"
+          },
+          {
+            "text": "\n\nDrops in: ",
+            "color": "$text"
+          },
+          {
+            "text": "Temple Room",
+            "color": "#7D520E"
+          }
+        ]
+      },
+      "uniqueId": "the_vault:the_last_torch",
+      "isNewInUpdate": true
+    },
     {
       "title": {
         "description": {
@@ -892,114 +938,6 @@
     {
       "title": {
         "description": {
-          "text": "Inferno's Reach",
-          "color": "#7D520E"
-        }
-      },
-      "description": {
-        "description": [
-          {
-            "text": "Used by the strongest fire wizards, ",
-            "color": "$text"
-          },
-          {
-            "text": "Inferno's Reach",
-            "color": "#7D520E"
-          },
-          {
-            "text": " empowers your ",
-            "color": "$text"
-          },
-          {
-            "text": "Fireball",
-            "color": "#7D520E"
-          },
-          {
-            "text": " ability.",
-            "color": "$text"
-          },
-          {
-            "text": "\n\nDrops in: ",
-            "color": "$text"
-          },
-          {
-            "text": "Raid Vaults",
-            "color": "#7D520E"
-          }
-        ]
-      },
-      "uniqueId": "the_vault:inferno_reach"
-    },
-    {
-      "title": {
-        "description": {
-          "text": "Chainlash",
-          "color": "#7D520E"
-        }
-      },
-      "description": {
-        "description": [
-          {
-            "text": "The ",
-            "color": "$text"
-          },
-          {
-            "text": "Chainlash",
-            "color": "$chains"
-          },
-          {
-            "text": " chains your hits from mob to mob.",
-            "color": "$text"
-          },
-          {
-            "text": "\n\nDrops in: ",
-            "color": "$text"
-          },
-          {
-            "text": "The Laboratory",
-            "color": "#7D520E"
-          }
-        ]
-      },
-      "uniqueId": "the_vault:chainlash"
-    },
-    {
-      "title": {
-        "description": {
-          "text": "The Baguette",
-          "color": "#7D520E"
-        }
-      },
-      "description": {
-        "description": [
-          {
-            "text": "Hungry? This freshly baked ",
-            "color": "$text"
-          },
-          {
-            "text": "Baguette",
-            "color": "#7D520E"
-          },
-          {
-            "text": " will taste good at any time.",
-            "color": "$text"
-          },
-          {
-            "text": "\n\nDrops in: ",
-            "color": "$text"
-          },
-          {
-            "text": "The Laboratory",
-            "color": "#7D520E"
-          }
-        ]
-      },
-      "uniqueId": "the_vault:baguette"
-    },
-
-    {
-      "title": {
-        "description": {
           "text": "Frozen Orb",
           "color": "#7D520E"
         }
@@ -1086,7 +1024,139 @@
       "uniqueId": "the_vault:echoflare",
       "isNewInUpdate": true
     },
-
+    {
+      "title": {
+        "description": {
+          "text": "Shamanic",
+          "color": "#7D520E"
+        }
+      },
+      "description": {
+        "description": [
+          {
+            "text": "A focus that calls your totems to your side, wherever the fight takes you.",
+            "color": "$text"
+          },
+          {
+            "text": "\n\nDrops in: ",
+            "color": "$text"
+          },
+          {
+            "text": "Temple Room",
+            "color": "#7D520E"
+          }
+        ]
+      },
+      "uniqueId": "the_vault:shamanic",
+      "isNewInUpdate": true
+    },
+    {
+      "title": {
+        "description": {
+          "text": "The Baguette",
+          "color": "#7D520E"
+        }
+      },
+      "description": {
+        "description": [
+          {
+            "text": "Hungry? This freshly baked ",
+            "color": "$text"
+          },
+          {
+            "text": "Baguette",
+            "color": "#7D520E"
+          },
+          {
+            "text": " keeps you and your whole party fed, wherever they are.",
+            "color": "$text"
+          },
+          {
+            "text": "\n\nDrops in: ",
+            "color": "$text"
+          },
+          {
+            "text": "The Laboratory",
+            "color": "#7D520E"
+          }
+        ]
+      },
+      "uniqueId": "the_vault:baguette"
+    },
+    {
+      "title": {
+        "description": {
+          "text": "Chainlash",
+          "color": "#7D520E"
+        }
+      },
+      "description": {
+        "description": [
+          {
+            "text": "The ",
+            "color": "$text"
+          },
+          {
+            "text": "Chainlash",
+            "color": "$chains"
+          },
+          {
+            "text": " chains your hits from mob to mob.",
+            "color": "$text"
+          },
+          {
+            "text": "\n\nDrops in: ",
+            "color": "$text"
+          },
+          {
+            "text": "The Laboratory",
+            "color": "#7D520E"
+          }
+        ]
+      },
+      "uniqueId": "the_vault:chainlash"
+    },
+    {
+      "title": {
+        "description": {
+          "text": "Inferno's Reach",
+          "color": "#7D520E"
+        }
+      },
+      "description": {
+        "description": [
+          {
+            "text": "Used by the strongest fire wizards, ",
+            "color": "$text"
+          },
+          {
+            "text": "Inferno's Reach",
+            "color": "#7D520E"
+          },
+          {
+            "text": " empowers your ",
+            "color": "$text"
+          },
+          {
+            "text": "Fireball",
+            "color": "#7D520E"
+          },
+          {
+            "text": " ability.",
+            "color": "$text"
+          },
+          {
+            "text": "\n\nDrops in: ",
+            "color": "$text"
+          },
+          {
+            "text": "Raid Vaults",
+            "color": "#7D520E"
+          }
+        ]
+      },
+      "uniqueId": "the_vault:inferno_reach"
+    },
     {
       "title": {
         "description": {
@@ -1146,8 +1216,6 @@
       "uniqueId": "the_vault:frozen_heart",
       "isNewInUpdate": true
     },
-
-
     {
       "title": {
         "description": {
@@ -1172,84 +1240,6 @@
         ]
       },
       "uniqueId": "the_vault:quickstone",
-      "isNewInUpdate": true
-    },
-    {
-      "title": {
-        "description": {
-          "text": "The Last Torch",
-          "color": "#7D520E"
-        }
-      },
-      "description": {
-        "description": [
-          {
-            "text": "The last of the altar torches, still burning. Fully charged hits set mobs Burning.",
-            "color": "$text"
-          },
-          {
-            "text": "\n\nDrops in: ",
-            "color": "$text"
-          },
-          {
-            "text": "Temple Room",
-            "color": "#7D520E"
-          }
-        ]
-      },
-      "uniqueId": "the_vault:the_last_torch",
-      "isNewInUpdate": true
-    },
-    {
-      "title": {
-        "description": {
-          "text": "Hushsteps",
-          "color": "#7D520E"
-        }
-      },
-      "description": {
-        "description": [
-          {
-            "text": "Soft boots made for sneaking past the Watchers. Hits from behind land harder.",
-            "color": "$text"
-          },
-          {
-            "text": "\n\nDrops in: ",
-            "color": "$text"
-          },
-          {
-            "text": "Temple Room",
-            "color": "#7D520E"
-          }
-        ]
-      },
-      "uniqueId": "the_vault:hushsteps",
-      "isNewInUpdate": true
-    },
-    {
-      "title": {
-        "description": {
-          "text": "Shamanic",
-          "color": "#7D520E"
-        }
-      },
-      "description": {
-        "description": [
-          {
-            "text": "A focus that calls your totems to your side, wherever the fight takes you.",
-            "color": "$text"
-          },
-          {
-            "text": "\n\nDrops in: ",
-            "color": "$text"
-          },
-          {
-            "text": "Temple Room",
-            "color": "#7D520E"
-          }
-        ]
-      },
-      "uniqueId": "the_vault:shamanic",
       "isNewInUpdate": true
     }
   ]

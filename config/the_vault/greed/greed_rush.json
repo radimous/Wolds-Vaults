@@ -40,10 +40,8 @@
     "expensive_materials": [
       {
         "items": [
-          "the_vault:wild_focus", "the_vault:amplifying_focus", "the_vault:nullifying_focus", "the_vault:opportunistic_focus",
-          "the_vault:resilient_focus", "the_vault:fundamental_focus", "the_vault:faceted_focus", "the_vault:chaotic_focus",
-          "the_vault:waxing_focus", "the_vault:waning_focus", "the_vault:empowered_chaotic_focus", "the_vault:cryonic_focus",
-          "the_vault:pyretic_focus"
+          "the_vault:wild_focus", "the_vault:amplifying_focus", "the_vault:nullifying_focus", "the_vault:waning_focus",
+          "the_vault:waxing_focus"
         ],
         "minAmount": 240, "maxAmount": 400
       },

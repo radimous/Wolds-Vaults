@@ -242,6 +242,7 @@
       "the_vault:gear/armor/green_christmas_hat",
       "the_vault:gear/armor/red_christmas_hat",
       "the_vault:gear/armor/snowman",
+      "the_vault:gear/armor/grinchs_beard",
       "the_vault:gear/armor/retirement",
       "the_vault:gear/armor/terra",
       "the_vault:gear/armor/combat",
@@ -250,7 +251,9 @@
       "the_vault:gear/armor/bloodbane",
 	  "the_vault:gear/armor/dread_steps",
       "the_vault:gear/armor/hoarders_harness",
-      "the_vault:gear/armor/triumphant_crown"
+      "the_vault:gear/armor/triumphant_crown",
+      "the_vault:gear/armor/jelly_bean_crown",
+      "the_vault:gear/armor/solcrown"
     ]
   },
   "SWORD_MODEL_ROLLS": {
@@ -383,7 +386,8 @@
       "the_vault:gear/sword/jolly_sword",
       "the_vault:gear/sword/terras_wrath",
       "the_vault:gear/sword/skull_sword",
-	  "the_vault:gear/sword/plunder_n_cheese"
+	  "the_vault:gear/sword/plunder_n_cheese",
+      "the_vault:gear/sword/oblivion_saber"
     ]
   },
   "AXE_MODEL_ROLLS": {
@@ -639,7 +643,8 @@
       "the_vault:gear/wand/backscratcher",
       "the_vault:gear/wand/spring_wand",
       "the_vault:gear/wand/sweetcaster",
-      "the_vault:gear/wand/terraforce_wand"
+      "the_vault:gear/wand/terraforce_wand",
+      "the_vault:gear/wand/pride_keepers_wand"
     ]
   },
   "FOCUS_MODEL_ROLLS": {

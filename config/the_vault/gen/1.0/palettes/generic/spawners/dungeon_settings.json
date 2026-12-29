@@ -79,7 +79,7 @@
                     "type": "weighted_target",
                     "target": "the_vault:vault_spawner{group:\"champion\"}",
                     "output": {
-                        "the_vault:vault_spawner{waves:1,pause:40,attempts:1,fixed_attempts:1b}": 3
+                        "the_vault:vault_spawner{waves:1,pause:40,attempts:1,fixed_attempts:1b,appear:\"rise\",player_clearance:6,wake_height:1}": 3
                     }
                 }
             ]

@@ -6,7 +6,7 @@
     },
     {
       "item": "the_vault:crystal_seal_empty",
-      "value": "Craft objective seals from it at the Crystal Workbench (Objectives tab). Also used for some Vault Rocks."
+      "value": "Used to craft Seals and some Vault Rocks"
     },
     {
       "item": "the_vault:crystal_seal_scout",
@@ -34,7 +34,15 @@
     },
     {
       "item": "the_vault:crystal_seal_big_prophet",
-      "value": "Use in the Crystal Workbench to set the objective to <#488ebd>Bingo<gray> (5x5)"
+      "value": "Use in the Crystal Workbench to set the objective to <#4990bf>Bingo<gray> (5x5)"
+    },
+    {
+      "item": "the_vault:crystal_seal_collector",
+      "value": "Use in the Crystal Workbench to set the objective to <#8bc34a>Collector<gray> (4x4)"
+    },
+    {
+      "item": "the_vault:crystal_seal_big_collector",
+      "value": "Use in the Crystal Workbench to set the objective to <#8bc34a>Collector<gray> (5x5)"
     },
     {
       "item": "the_vault:crystal_seal_greed",
@@ -50,7 +58,7 @@
     },
     {
       "item": "the_vault:phoenix_feather",
-      "value": "Use in the Crystal Workbench as a capstone, making the crystal <#a64141>unmodifiable <gray>and adding the <#FF8900>Phoenix<gray> modifier"
+      "value": "Adds <#FF8900>Phoenix<gray> and makes the crystal <#a64141>unmodifiable"
     },
     {
       "item": "the_vault:capstone_blacksmith",
@@ -78,7 +86,7 @@
     },
     {
       "item": "the_vault:capstone_peaceful",
-      "value": "Use in the Crystal Workbench as a capstone, making the crystal <#a64141>unmodifiable <gray>and adding the <#EBFF8D>Peaceful<gray> modifier"
+      "value": "Adds <#EBFF8D>Peaceful<gray> and makes the crystal <#a64141>unmodifiable"
     },
     {
       "item": "the_vault:augment",
@@ -90,15 +98,15 @@
     },
     {
       "item": "the_vault:crystal_seal_chaos",
-      "value": "Use in the Crystal Workbench to set the objective to <#d87b00>Chaos<gray>, or put it on a Vault Altar for a Chaos Crystal. Finish timed tasks for blessings, fail them for curses."
+      "value": "Use in the Crystal Workbench to set the objective to <#d87b00>Chaos"
     },
     {
       "item": "the_vault:crystal_seal_vessel",
-      "value": "Use in the Crystal Workbench to set the objective to <#f2c94c>The Vessel<gray>. A rematch at your selected Greed Tier, friends welcome. It only pays out with a Vessel Effigy in the objective modifier slot."
+      "value": "Use in the Crystal Workbench to set the objective to <#f2c94c>The Vessel"
     },
     {
       "item": "the_vault:vessel_effigy",
-      "value": "Put it in the objective modifier slot of a Vessel crystal at the Crystal Workbench. Kill the Vessel in that rematch and it pays like the trial: the coins you grabbed and a Greed Crate of that tier."
+      "value": "Makes a Vessel rematch pay out coins and a Greed Crate"
     },
     {
       "item": "the_vault:crystal_seal_herald",
@@ -106,11 +114,7 @@
     },
     {
       "item": "the_vault:crystal_seal_raid",
-      "value": "Put this Vault Rock on a Vault Altar to create an <#ca0000>Raid Crystal<gray>!"
-    },
-    {
-      "item": "the_vault:crystal_seal_raid_infinite",
-      "value": "Put this Vault Rock on a Vault Altar to create an <#ca0000>Infinite Raid Crystal<gray>!"
+      "value": "Put this Vault Rock on a Vault Altar to create a <#ca0000>Raid Crystal<gray>!"
     },
     {
       "item": "the_vault:crystal_seal_ordinator_build",
@@ -245,6 +249,10 @@
       "value": "Can point to different Points of Interest within a vault (Requires Research)"
     },
     {
+      "item": "the_vault:vault_map",
+      "value": "Shows the vault map inside a vault"
+    },
+    {
       "item": "the_vault:plain_burger",
       "value": "Consume to gain <$yellow>100-200<gray> Vault Experience"
     },
@@ -370,7 +378,11 @@
     },
     {
       "item": "the_vault:vault_rock",
-      "value": "Use in a Vault Altar to turn in to a Vault Crystal"
+      "value": "Use in a Vault Altar to make a Vault Crystal"
+    },
+    {
+      "item": "the_vault:exotic_vault_rock",
+      "value": "Use in a Vault Altar to make a Vault Crystal"
     },
     {
       "item": "the_vault:gem_pog",
@@ -838,7 +850,7 @@
     },
     {
       "item": "the_vault:repair_core",
-      "value": "This will repair a gear piece or tool fully while consuming a repair slot when used in an anvil."
+      "value": "Repairs a gear piece or tool fully, using one repair slot"
     },
     {
       "item": "the_vault:perfect_alexandrite",
@@ -930,11 +942,11 @@
     },
     {
       "item": "the_vault:shard_pouch",
-      "value": "Stores a large amount of <#4800FF>soul shards\nSoul shards <gray>picked up will go directly into the pouch."
+      "value": "Legacy. Turns into a Vault Pouch in your inventory."
     },
     {
       "item": "the_vault:coin_pouch",
-      "value": "Stores Vault Coins, Greed Coins and <#4800FF>Soul Shards<gray>.\nAnything of those you pick up goes straight into the pouch.\nWear it in the Pouch slot of your inventory."
+      "value": "Stores Vault Coins, Greed Coins and <#4800FF>Soul Shards<gray> you pick up"
     },
     {
       "item": "the_vault:artifact_fragment",
@@ -944,7 +956,6 @@
       "item": "the_vault:vault_artifact",
       "value": "An ancient artifact tied to the puzzle that unlocks the Herald"
     },
-
     {
       "item": "the_vault:vault_paxel",
       "value": "A Pickaxe, Axe and Shovel - all in one\nCan not be enchanted with mending"
@@ -1086,6 +1097,14 @@
       "value": "Crafting ingredient"
     },
     {
+      "item": "the_vault:lost_bounty",
+      "value": "<red>Legacy Item<gray> - No longer used"
+    },
+    {
+      "item": "the_vault:bounty_pearl",
+      "value": "<red>Legacy Item<gray> - No longer used"
+    },
+    {
       "item": "the_vault:mote_clarity",
       "value": "Reveals all curses on a Vault Crystal."
     },
@@ -1147,7 +1166,7 @@
     },
     {
       "item": "the_vault:antique_collector_book",
-      "value": "A collection book for all Antique stamps found in the vaults. \n<red>Note<gray>: Must be in inventory for antiques to drop"
+      "value": "A collection book for all Antique stamps found in the vaults.\n<red>Note<gray>: Must be carried or worn for antiques to drop"
     },
     {
       "item": "the_vault:unique_codex",
@@ -1189,19 +1208,19 @@
     },
     {
       "item": "the_vault:tool_station",
-      "value": "A vault workstation where vault tools can be crafted"
+      "value": "Used to craft vault tools"
     },
     {
       "item": "the_vault:inscription_table",
-      "value": "A vault workstation where inscriptions can be crafted"
+      "value": "Used to craft Inscriptions"
     },
     {
       "item": "the_vault:catalyst_infusion_table",
-      "value": "A vault workstation that crafts catalysts. Opens the Crystal Workbench on the Craft Catalysts tab."
+      "value": "Used to craft Catalysts"
     },
     {
       "item": "the_vault:augment_piece",
-      "value": "The base of every augment. Craft it into the augment of a theme you have won at the Crystal Workbench (Craft Augments).\nDrops from vault crates once you have the Augment Crafting research. Recycle an augment you don't need to get one back."
+      "value": "Used to craft Augments"
     },
     {
       "item": "the_vault:vault_catalyst",
@@ -1209,31 +1228,31 @@
     },
     {
       "item": "the_vault:augment_station",
-      "value": "A vault workstation that crafts augments. Opens the Crystal Workbench on the Craft Augments tab."
+      "value": "Used to craft Augments"
     },
     {
       "item": "the_vault:vault_artisan_station",
-      "value": "A vault workstation that modifies vault gear with foci, adds chosen affixes and seals gear"
+      "value": "Used to modify gear with Foci"
     },
     {
       "item": "the_vault:vault_sealer",
-      "value": "A vault workstation that seals gear. Opens the Artisan Station on the Seal tab."
+      "value": "Used to seal gear"
     },
     {
       "item": "the_vault:vault_jewel_application_station",
-      "value": "A vault workstation that applies jewels to tools. Opens the Tool Station on the Apply Jewels tab."
+      "value": "Used to apply Jewels to tools"
     },
     {
       "item": "the_vault:jewel_crafting_table",
-      "value": "A vault workstation that crafts jewels. Opens the Tool Station on the Craft Jewels tab."
+      "value": "Used to craft Jewels"
     },
     {
       "item": "the_vault:trinket_forge",
-      "value": "A vault workstation that forges trinkets. Opens the Vault Forge on the Trinkets tab."
+      "value": "Used to forge Trinkets"
     },
     {
       "item": "the_vault:crystal_workbench",
-      "value": "A vault workstation that modifies Vault Crystals and crafts catalysts, inscriptions and augments"
+      "value": "Used to modify Vault Crystals"
     },
     {
       "item": "the_vault:personal_vault",
@@ -1261,7 +1280,7 @@
     },
     {
       "item": "the_vault:card_essence_extractor",
-      "value": "<red>Legacy Item<gray> - Cards are upgraded in the Card Binder now. Right-click a placed one to get back what is inside."
+      "value": "<red>Legacy Item<gray> - No longer used"
     },
     {
       "item": "the_vault:unboxing_station",
@@ -1305,7 +1324,7 @@
     },
     {
       "item": "the_vault:alchemy_table",
-      "value": "Vault workstation where you choose the effects in your Vault Potion's slots. Opening it refills your potion"
+      "value": "Used to pick your Vault Potion's effects"
     },
     {
       "item": "the_vault:card_binder",
@@ -1365,7 +1384,7 @@
     },
     {
       "item": "the_vault:greed_cauldron",
-      "value": "Retired. Greed Crystals take your vault materials now. Break a placed one to get back what it cost."
+      "value": "<red>Legacy Item<gray> - No longer used"
     },
     {
       "item": "the_vault:greedy_anchor",
@@ -1377,11 +1396,15 @@
     },
     {
       "item": "the_vault:deck_station",
-      "value": "Craft card decks and cores."
+      "value": "Used to forge cards and make decks"
+    },
+    {
+      "item": "the_vault:reclamation_altar",
+      "value": "<red>Legacy Item<gray> - No longer used"
     },
     {
       "item": "the_vault:player_customisation_station",
-      "value": "Retired. Titles, emblems, trails and auras are configured in the Looks settings now"
+      "value": "<red>Legacy Item"
     },
     {
       "item": "the_vault:greed_coin",

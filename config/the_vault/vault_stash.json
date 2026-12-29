@@ -32,7 +32,8 @@
         "the_vault:cluster_petzanite",
         "the_vault:cluster_xenium",
         "the_vault:omega_pog",
-        "the_vault:gemstone"
+        "the_vault:gemstone",
+        "minecraft:emerald"
       ]
     },
     {
@@ -356,6 +357,18 @@
         },
         {
           "item": "the_vault:chunk_xenium",
+          "factor": 9
+        }
+      ]
+    },
+    {
+      "forms": [
+        {
+          "item": "minecraft:emerald",
+          "factor": 1
+        },
+        {
+          "item": "minecraft:emerald_block",
           "factor": 9
         }
       ]

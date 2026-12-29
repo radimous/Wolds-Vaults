@@ -2840,7 +2840,7 @@
     "shield_bash_retribution": {
       "type": "gear",
       "name": {
-        "text": "Shield Bash Card"
+        "text": "Shield Throw Card"
       },
       "model": "the_vault:card/icon/retribution#inventory",
       "groups": [
@@ -3482,7 +3482,7 @@
       "name": {
         "text": "Earthquake Card"
       },
-      "model": "the_vault:card/icon/earthquake#inventory",
+      "model": "the_vault:card/icon/earthquake_singularity#inventory",
       "groups": [
         "Arcane",
         "Offensive"
@@ -6555,10 +6555,30 @@
       ],
       "maxTier": 1
     },
+    "earthquake_big_boom": {
+      "type": "gear",
+      "name": {
+        "text": "Earthquake Card"
+      },
+      "model": "the_vault:card/icon/earthquake_big_boom#inventory",
+      "groups": [
+        "Arcane",
+        "Offensive"
+      ],
+      "attribute": "the_vault:added_ability_level",
+      "pool": [
+        {
+          "tier": 1,
+          "abilityKey": "Earthquake_Big_Boom",
+          "levelChange": 1
+        }
+      ],
+      "maxTier": 1
+    },
     "shield_bash": {
       "type": "gear",
       "name": {
-        "text": "Shield Bash Card"
+        "text": "Shield Throw Card"
       },
       "model": "the_vault:card/icon/shield_bash#inventory",
       "groups": [
@@ -6578,7 +6598,7 @@
     "shield_bash_earthshatter": {
       "type": "gear",
       "name": {
-        "text": "Shield Bash Card"
+        "text": "Shield Throw Card"
       },
       "model": "the_vault:card/icon/shield_bash#inventory",
       "groups": [
@@ -7141,7 +7161,7 @@
         "weight": 1
       },
       {
-        "value": "earthquake_tremor",
+        "value": "earthquake_big_boom",
         "weight": 1
       },
       {

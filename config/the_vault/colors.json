@@ -48,6 +48,8 @@
       "lightgray": "#e0e0e0",
       "darkgray": "#424242",
       "gearResistance": "#FEDD00",
+      "gearArmour": "#48BAF8",
+      "gearThorns": "#EC9EC0",
       "castType": "#1e1e1e",
       "poison": "#6fe95a",
       "baby": "#f5b2f9",

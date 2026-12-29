@@ -2,7 +2,7 @@
   "ETCHINGS": {
     "the_vault:etching_shield_bash_damage": {
       "name": "Bonebreaker",
-      "description": "<white>Shield Bash<gray> deals an extra <yellow>%.0fpvalue% <gray>of your <#C23627>Attack Damage",
+      "description": "<white>Shield Throw<gray> deals an extra <yellow>%.0fpvalue% <gray>of your <#C23627>Attack Damage",
       "color": 16777215,
       "typeGroups": [
         "Utility"
@@ -3336,7 +3336,7 @@
     },
     "the_vault:etching_ice_bolt_multicast": {
       "name": "Frozen Barrage",
-      "description": "<white>Ice Bolt<gray> and <white>Glacial Blast<gray> quickly cast themselves <yellow>%dvalue <gray>more time{value!=1=s}, each at a quarter of their damage before your other etchings",
+      "description": "<white>Ice Bolt<gray> and <white>Glacial Blast<gray> quickly cast themselves <yellow>%dvalue <gray>more time{value!=1=s}, each at a quarter of their damage",
       "color": 16777215,
       "typeGroups": [],
       "minGreedTier": 1,
@@ -3991,7 +3991,7 @@
       "build": "Frost"
     },
     "the_vault:etching_implode_mana_regen": {
-      "name": "Singularity",
+      "name": "Overflow",
       "description": "<gray>Every mob <white>Implode<gray> kills raises your mana regeneration by <yellow>%.0fpvalue% <gray>for 10 seconds, up to 5 kills",
       "color": 16777215,
       "typeGroups": [],
@@ -4320,7 +4320,7 @@
     },
     "the_vault:etching_lucky_cooldown_reset": {
       "name": "Lucky Reset",
-      "description": "<gray>Proccing <#6DF5A3>Lucky Hit <gray>takes <yellow>%.0fpvalue% <gray>off the remaining cooldown of a random ability, each ability at most once a second",
+      "description": "<gray>Proccing <#6DF5A3>Lucky Hit <gray>takes <yellow>%.0fpvalue% <gray>off the remaining cooldown of a random ability",
       "color": 16777215,
       "typeGroups": [],
       "minGreedTier": 1,
@@ -6797,7 +6797,7 @@
     },
     "the_vault:etching_smite_stun": {
       "name": "Thunderclap",
-      "description": "<white>Smite<gray> has a <yellow>%.0fpvalue% <gray>chance to stun mobs, each mob at most once every 3 seconds",
+      "description": "<white>Smite<gray> has a <yellow>%.0fpvalue% <gray>chance to stun mobs",
       "color": 16777215,
       "typeGroups": [],
       "minGreedTier": 1,
@@ -7843,7 +7843,7 @@
     },
     "the_vault:etching_nova_recast": {
       "name": "Nova Encore",
-      "description": "Your <white>Nova<gray> casts again 1 second later. <white>Nova<gray> and <white>Poison Nova<gray> repeat at <yellow>%dvalue% <gray>of their unetched damage. <white>Frost Nova<gray> chills nearby mobs again.",
+      "description": "<white>Nova<gray>, <white>Frost Nova<gray> and <white>Poison Nova<gray> cast again 1 second later, <white>Nova<gray> and <white>Poison Nova<gray> at <yellow>%dvalue% <gray>of their damage",
       "color": 16777215,
       "typeGroups": [],
       "minGreedTier": 1,
@@ -8171,7 +8171,7 @@
     },
     "the_vault:etching_ground_zero": {
       "name": "Ground Zero",
-      "description": "<white>Mega Jump<gray>, <white>Hangtime<gray> and a bounce off your own <white>Springboard<gray> cast your <white>Nova<gray>, <white>Frost Nova<gray> or <white>Poison Nova<gray> at level <yellow>%dvalue <gray>where you take off, at most once every 5 seconds, with no mana cost. It counts as your own cast, so <white>Nova Encore<gray> and your Nova etchings work with it",
+      "description": "<white>Mega Jump<gray>, <white>Hangtime<gray> and a bounce off your own <white>Springboard<gray> cast your <white>Nova<gray>, <white>Frost Nova<gray> or <white>Poison Nova<gray> at level <yellow>%dvalue <gray>where you take off, at most once every 5 seconds",
       "color": 16777215,
       "typeGroups": [],
       "minGreedTier": 1,
@@ -10245,7 +10245,7 @@
     },
     "the_vault:etching_poison_mana": {
       "name": "Toxivore",
-      "description": "<gray>Your poison gives you <yellow>%dvalue <gray>mana for every poisoned mob, at most once per mob per second",
+      "description": "<gray>Your poison gives you <yellow>%dvalue <gray>mana per poisoned mob every second",
       "color": 16777215,
       "typeGroups": [],
       "minGreedTier": 1,
@@ -17183,7 +17183,7 @@
     },
     "the_vault:etching_earthquake_recast_delay": {
       "name": "Aftershock",
-      "description": "<white>Earthquake<gray>, <white>Singularity<gray> and <white>Tremor<gray> send one more shock 1 second after the cast, dealing <yellow>%dvalue% <gray>of a shock's damage",
+      "description": "<white>Earthquake<gray> and <white>Singularity<gray> send one more shock 1 second after the cast, and <white>Big Boom<gray> one more blast 1 second after it goes off, dealing <yellow>%dvalue% <gray>of a shock's or blast's damage",
       "color": 16777215,
       "typeGroups": [],
       "minGreedTier": 1,
@@ -17839,7 +17839,7 @@
     },
     "the_vault:etching_earthquake_chest_loot": {
       "name": "Lootquake",
-      "description": "<white>Earthquake<gray>, <white>Singularity<gray> and <white>Tremor<gray> also spill out the loot of chests in their radius, with <yellow>{value>0=+}%.0fpvalue% <gray>item quantity",
+      "description": "<white>Earthquake<gray>, <white>Singularity<gray> and <white>Big Boom<gray> also spill out the loot of chests in their radius, with <yellow>{value>0=+}%.0fpvalue% <gray>item quantity",
       "color": 16777215,
       "typeGroups": [],
       "minGreedTier": 1,
@@ -21452,7 +21452,7 @@
     },
     "the_vault:etching_minefield": {
       "name": "Minefield",
-      "description": "<white>Chaos Cube<gray> drops <yellow>4 <gray>Chaos Mines per bounce, <white>Sticky Cube<gray> <yellow>8 <gray>when it explodes. Stepping on a mine or blasting it with your next cube sets it off for <yellow>%.0fpvalue% <gray>of the blast, and it sets off the mines around it",
+      "description": "<white>Chaos Cube<gray> drops <yellow>4 <gray>Chaos Mines per bounce and <white>Sticky Cube<gray> <yellow>8 <gray>when it explodes, each dealing <yellow>%.0fpvalue% <gray>of the blast",
       "color": 16777215,
       "typeGroups": [],
       "minGreedTier": 1,
@@ -21780,7 +21780,8 @@
     },
     "the_vault:etching_unlucky": {
       "name": "Unlucky",
-      "description": "<gray>Land <yellow>5 <gray>melee hits in a row without a <#6DF5A3>Lucky Hit<gray> and your next <white>Chaos Cube<gray>, <white>Sticky Cube<gray>, <white>Earthquake<gray>, <white>Singularity<gray>, <white>Tremor<gray>, <white>Javelin<gray>, <white>Piercing Javelin<gray> or <white>Scatter Javelin<gray> deals <yellow>+%.0fpvalue% <gray>damage (<white>Scatter Javelin<gray> splits it across its javelins)",
+      "description": "<gray>Land <yellow>5 <gray>melee hits in a row without a <#6DF5A3>Lucky Hit<gray> and your next <white>Chaos Cube<gray>, <white>Earthquake<gray>, <white>Javelin<gray> or <white>Shield Throw<gray> ability (any spec) deals <yellow>+%.0fpvalue% <gray>damage",
+      "shiftDescription": "<gray>Land <yellow>5 <gray>melee hits in a row without a <#6DF5A3>Lucky Hit<gray> and your next <white>Chaos Cube<gray>, <white>Sticky Cube<gray>, <white>Earthquake<gray>, <white>Singularity<gray>, <white>Big Boom<gray>, <white>Javelin<gray>, <white>Piercing Javelin<gray>, <white>Scatter Javelin<gray>, <white>Shield Throw<gray>, <white>Bulwark<gray> or <white>Battering Ram<gray> deals <yellow>+%.0fpvalue% <gray>damage",
       "color": 16777215,
       "typeGroups": [],
       "minGreedTier": 1,
@@ -22108,7 +22109,8 @@
     },
     "the_vault:etching_call_to_arms": {
       "name": "Call to Arms",
-      "description": "<white>Chaos Cube<gray>, <white>Sticky Cube<gray>, <white>Earthquake<gray>, <white>Singularity<gray>, <white>Tremor<gray>, <white>Javelin<gray>, <white>Piercing Javelin<gray> and <white>Scatter Javelin<gray> also spend up to <yellow>20 <white>Battle Cry<gray> stacks when cast, dealing <yellow>+%.0fpvalue% <gray>damage per stack (<white>Scatter Javelin<gray> splits it across its javelins)",
+      "description": "<white>Chaos Cube<gray>, <white>Earthquake<gray>, <white>Javelin<gray> and <white>Shield Throw<gray> abilities (any spec) also spend up to <yellow>20 <white>Battle Cry<gray> stacks when cast, dealing <yellow>+%.0fpvalue% <gray>damage per stack",
+      "shiftDescription": "<white>Chaos Cube<gray>, <white>Sticky Cube<gray>, <white>Earthquake<gray>, <white>Singularity<gray>, <white>Big Boom<gray>, <white>Javelin<gray>, <white>Piercing Javelin<gray>, <white>Scatter Javelin<gray>, <white>Shield Throw<gray>, <white>Bulwark<gray> and <white>Battering Ram<gray> also spend up to <yellow>20 <white>Battle Cry<gray> stacks when cast, dealing <yellow>+%.0fpvalue% <gray>damage per stack",
       "color": 16777215,
       "typeGroups": [],
       "minGreedTier": 1,
@@ -27936,7 +27938,7 @@
     },
     "the_vault:etching_stormbreaker": {
       "name": "Stormbreaker",
-      "description": "<white>Lightning Strike<gray>, <white>Ball Lightning<gray>, <white>Charged Bolts<gray>, <white>Storm Arrow<gray>'s cloud and <white>Static Bloom<gray> deal up to <yellow>+%.0fpvalue% <gray>damage the more staggered the target is. Chilled counts as half staggered, Frozen and Stunned as fully",
+      "description": "<white>Lightning Strike<gray>, <white>Ball Lightning<gray>, <white>Charged Bolts<gray>, <white>Storm Arrow<gray>'s cloud and <white>Static Bloom<gray> deal up to <yellow>+%.0fpvalue% <gray>damage to staggered, Frozen or Stunned mobs, half to Chilled ones",
       "color": 16777215,
       "typeGroups": [],
       "minGreedTier": 1,
@@ -28592,7 +28594,7 @@
     },
     "the_vault:etching_static_bloom": {
       "name": "Static Bloom",
-      "description": "<white>Storm Arrow<gray>'s cloud strikes charge their target with <yellow>%.0fpvalue% <gray>of each strike, up to 8 strikes, for 10 seconds. Your next <white>Lightning Strike<gray> on it discharges it all at once",
+      "description": "<white>Storm Arrow<gray>'s cloud strikes store <yellow>%.0fpvalue% <gray>of their damage on the mob for 10 seconds, up to 8 strikes, and your next <white>Lightning Strike<gray> on it deals it all at once",
       "color": 16777215,
       "typeGroups": [],
       "minGreedTier": 1,
@@ -30232,7 +30234,7 @@
     },
     "the_vault:etching_shield_bash_vulnerable": {
       "name": "Shatterpoint",
-      "description": "<white>Shield Bash<gray>, <white>Bulwark<gray> and <white>Battering Ram<gray> apply <yellow>%dvalue <gray>stack{value!=1=s} of <yellow>Vulnerable <gray>to the mobs they hit for 3 seconds",
+      "description": "<white>Shield Throw<gray>, <white>Bulwark<gray> and <white>Battering Ram<gray> apply <yellow>%dvalue <gray>stack{value!=1=s} of <yellow>Vulnerable <gray>to the mobs they hit for 3 seconds",
       "color": 16777215,
       "typeGroups": [],
       "minGreedTier": 1,
@@ -30894,7 +30896,7 @@
     },
     "the_vault:etching_quill_chain": {
       "name": "Quillstorm",
-      "description": "<white>Quill<gray> chains your Thorns to <yellow>%dvalue <gray>more mob{value!=1=s}",
+      "description": "<white>Quill<gray>: every spent quill also hits <yellow>%dvalue <gray>more mob{value!=1=s} near its target",
       "color": 16777215,
       "typeGroups": [],
       "minGreedTier": 1,
@@ -31222,7 +31224,7 @@
     },
     "the_vault:etching_shield_bash_more": {
       "name": "Wrathful Ward",
-      "description": "<white>Shield Bash<gray>, <white>Bulwark<gray> and <white>Battering Ram<gray> deal <yellow>+%.0fpvalue% <gray>damage",
+      "description": "<white>Shield Throw<gray>, <white>Bulwark<gray> and <white>Battering Ram<gray> deal <yellow>+%.0fpvalue% <gray>damage",
       "color": 16777215,
       "typeGroups": [],
       "minGreedTier": 1,
@@ -33539,7 +33541,7 @@
     },
     "the_vault:etching_earthquake_damage": {
       "name": "Faultline",
-      "description": "<white>Earthquake<gray>, <white>Singularity<gray> and <white>Tremor<gray> deal <yellow>+%.0fpvalue% <gray>damage",
+      "description": "<white>Earthquake<gray>, <white>Singularity<gray> and <white>Big Boom<gray> deal <yellow>+%.0fpvalue% <gray>damage",
       "color": 16777215,
       "typeGroups": [],
       "minGreedTier": 1,
@@ -33868,7 +33870,7 @@
       "abilities": [
         "Earthquake_Base",
         "Earthquake_Singularity",
-        "Earthquake_Tremor"
+        "Earthquake_Big_Boom"
       ]
     },
     "the_vault:etching_tremor_vulnerable": {
@@ -33876,7 +33878,7 @@
       "description": "<gray>Mobs stunned by <white>Tremor<gray> get <yellow>%dvalue <gray>stack{value!=1=s} of <yellow>Vulnerable <gray>while they stay stunned",
       "color": 16777215,
       "typeGroups": [],
-      "minGreedTier": 1,
+      "minGreedTier": 999,
       "attributes": [
         {
           "attribute": "the_vault:etching_tremor_vulnerable",
@@ -34198,6 +34200,1974 @@
         }
       ],
       "build": "Earth"
+    },
+    "the_vault:etching_earthquake_stun": {
+      "name": "Tremor",
+      "description": "<white>Earthquake<gray> and <white>Singularity<gray> shocks have a <yellow>%.0fpvalue% <gray>chance to stun the mobs they hit for 1.5 seconds",
+      "color": 16777215,
+      "typeGroups": [],
+      "minGreedTier": 1,
+      "attributes": [
+        {
+          "attribute": "the_vault:etching_earthquake_stun",
+          "group": "EtchingGroup",
+          "identifier": "the_vault:etching_earthquake_stun",
+          "tags": [],
+          "tiers": [
+            {
+              "minGreedTier": 0,
+              "maxGreedTier": 0,
+              "weight": 100,
+              "value": {
+                "min": 0.2,
+                "max": 0.33,
+                "step": 0.01
+              }
+            },
+            {
+              "minGreedTier": 1,
+              "maxGreedTier": 1,
+              "weight": 100,
+              "value": {
+                "min": 0.2,
+                "max": 0.33,
+                "step": 0.01
+              }
+            },
+            {
+              "minGreedTier": 2,
+              "maxGreedTier": 2,
+              "weight": 100,
+              "value": {
+                "min": 0.21,
+                "max": 0.34,
+                "step": 0.01
+              }
+            },
+            {
+              "minGreedTier": 3,
+              "maxGreedTier": 3,
+              "weight": 100,
+              "value": {
+                "min": 0.21,
+                "max": 0.34,
+                "step": 0.01
+              }
+            },
+            {
+              "minGreedTier": 4,
+              "maxGreedTier": 4,
+              "weight": 100,
+              "value": {
+                "min": 0.21,
+                "max": 0.34,
+                "step": 0.01
+              }
+            },
+            {
+              "minGreedTier": 5,
+              "maxGreedTier": 5,
+              "weight": 100,
+              "value": {
+                "min": 0.22,
+                "max": 0.35,
+                "step": 0.01
+              }
+            },
+            {
+              "minGreedTier": 6,
+              "maxGreedTier": 6,
+              "weight": 100,
+              "value": {
+                "min": 0.23,
+                "max": 0.36,
+                "step": 0.01
+              }
+            },
+            {
+              "minGreedTier": 7,
+              "maxGreedTier": 7,
+              "weight": 100,
+              "value": {
+                "min": 0.23,
+                "max": 0.36,
+                "step": 0.01
+              }
+            },
+            {
+              "minGreedTier": 8,
+              "maxGreedTier": 8,
+              "weight": 100,
+              "value": {
+                "min": 0.24,
+                "max": 0.37,
+                "step": 0.01
+              }
+            },
+            {
+              "minGreedTier": 9,
+              "maxGreedTier": 9,
+              "weight": 100,
+              "value": {
+                "min": 0.25,
+                "max": 0.37,
+                "step": 0.01
+              }
+            },
+            {
+              "minGreedTier": 10,
+              "maxGreedTier": 10,
+              "weight": 100,
+              "value": {
+                "min": 0.25,
+                "max": 0.38,
+                "step": 0.01
+              }
+            },
+            {
+              "minGreedTier": 11,
+              "maxGreedTier": 11,
+              "weight": 100,
+              "value": {
+                "min": 0.25,
+                "max": 0.38,
+                "step": 0.01
+              }
+            },
+            {
+              "minGreedTier": 12,
+              "maxGreedTier": 12,
+              "weight": 100,
+              "value": {
+                "min": 0.26,
+                "max": 0.39,
+                "step": 0.01
+              }
+            },
+            {
+              "minGreedTier": 13,
+              "maxGreedTier": 13,
+              "weight": 100,
+              "value": {
+                "min": 0.27,
+                "max": 0.4,
+                "step": 0.01
+              }
+            },
+            {
+              "minGreedTier": 14,
+              "maxGreedTier": 14,
+              "weight": 100,
+              "value": {
+                "min": 0.27,
+                "max": 0.4,
+                "step": 0.01
+              }
+            },
+            {
+              "minGreedTier": 15,
+              "maxGreedTier": 15,
+              "weight": 100,
+              "value": {
+                "min": 0.28,
+                "max": 0.41,
+                "step": 0.01
+              }
+            },
+            {
+              "minGreedTier": 16,
+              "maxGreedTier": 16,
+              "weight": 100,
+              "value": {
+                "min": 0.28,
+                "max": 0.41,
+                "step": 0.01
+              }
+            },
+            {
+              "minGreedTier": 17,
+              "maxGreedTier": 17,
+              "weight": 100,
+              "value": {
+                "min": 0.29,
+                "max": 0.42,
+                "step": 0.01
+              }
+            },
+            {
+              "minGreedTier": 18,
+              "maxGreedTier": 18,
+              "weight": 100,
+              "value": {
+                "min": 0.29,
+                "max": 0.42,
+                "step": 0.01
+              }
+            },
+            {
+              "minGreedTier": 19,
+              "maxGreedTier": 19,
+              "weight": 100,
+              "value": {
+                "min": 0.3,
+                "max": 0.43,
+                "step": 0.01
+              }
+            },
+            {
+              "minGreedTier": 20,
+              "maxGreedTier": 20,
+              "weight": 100,
+              "value": {
+                "min": 0.31,
+                "max": 0.44,
+                "step": 0.01
+              }
+            },
+            {
+              "minGreedTier": 21,
+              "maxGreedTier": 21,
+              "weight": 100,
+              "value": {
+                "min": 0.31,
+                "max": 0.44,
+                "step": 0.01
+              }
+            },
+            {
+              "minGreedTier": 22,
+              "maxGreedTier": 22,
+              "weight": 100,
+              "value": {
+                "min": 0.31,
+                "max": 0.44,
+                "step": 0.01
+              }
+            },
+            {
+              "minGreedTier": 23,
+              "maxGreedTier": 23,
+              "weight": 100,
+              "value": {
+                "min": 0.32,
+                "max": 0.45,
+                "step": 0.01
+              }
+            },
+            {
+              "minGreedTier": 24,
+              "maxGreedTier": 24,
+              "weight": 100,
+              "value": {
+                "min": 0.32,
+                "max": 0.45,
+                "step": 0.01
+              }
+            },
+            {
+              "minGreedTier": 25,
+              "maxGreedTier": 25,
+              "weight": 100,
+              "value": {
+                "min": 0.33,
+                "max": 0.46,
+                "step": 0.01
+              }
+            },
+            {
+              "minGreedTier": 26,
+              "maxGreedTier": 26,
+              "weight": 100,
+              "value": {
+                "min": 0.34,
+                "max": 0.47,
+                "step": 0.01
+              }
+            },
+            {
+              "minGreedTier": 27,
+              "maxGreedTier": 27,
+              "weight": 100,
+              "value": {
+                "min": 0.34,
+                "max": 0.47,
+                "step": 0.01
+              }
+            },
+            {
+              "minGreedTier": 28,
+              "maxGreedTier": 28,
+              "weight": 100,
+              "value": {
+                "min": 0.34,
+                "max": 0.47,
+                "step": 0.01
+              }
+            },
+            {
+              "minGreedTier": 29,
+              "maxGreedTier": 29,
+              "weight": 100,
+              "value": {
+                "min": 0.35,
+                "max": 0.48,
+                "step": 0.01
+              }
+            },
+            {
+              "minGreedTier": 30,
+              "maxGreedTier": -1,
+              "weight": 100,
+              "value": {
+                "min": 0.36,
+                "max": 0.49,
+                "step": 0.01
+              }
+            }
+          ]
+        }
+      ],
+      "build": "Earth"
+    },
+    "the_vault:etching_big_boom_whack": {
+      "name": "Pinata",
+      "description": "<white>Big Boom<gray> deals <yellow>+%.0fpvalue% <gray>damage for every full-strength hit you land on its bomb before it goes off",
+      "color": 16777215,
+      "typeGroups": [],
+      "minGreedTier": 1,
+      "attributes": [
+        {
+          "attribute": "the_vault:etching_big_boom_whack",
+          "group": "EtchingGroup",
+          "identifier": "the_vault:etching_big_boom_whack",
+          "tags": [],
+          "tiers": [
+            {
+              "minGreedTier": 0,
+              "maxGreedTier": 0,
+              "weight": 100,
+              "value": {
+                "min": 0.06,
+                "max": 0.1,
+                "step": 0.01
+              }
+            },
+            {
+              "minGreedTier": 1,
+              "maxGreedTier": 1,
+              "weight": 100,
+              "value": {
+                "min": 0.06,
+                "max": 0.1,
+                "step": 0.01
+              }
+            },
+            {
+              "minGreedTier": 2,
+              "maxGreedTier": 2,
+              "weight": 100,
+              "value": {
+                "min": 0.07,
+                "max": 0.12,
+                "step": 0.01
+              }
+            },
+            {
+              "minGreedTier": 3,
+              "maxGreedTier": 3,
+              "weight": 100,
+              "value": {
+                "min": 0.08,
+                "max": 0.14,
+                "step": 0.01
+              }
+            },
+            {
+              "minGreedTier": 4,
+              "maxGreedTier": 4,
+              "weight": 100,
+              "value": {
+                "min": 0.09,
+                "max": 0.16,
+                "step": 0.01
+              }
+            },
+            {
+              "minGreedTier": 5,
+              "maxGreedTier": 5,
+              "weight": 100,
+              "value": {
+                "min": 0.11,
+                "max": 0.18,
+                "step": 0.01
+              }
+            },
+            {
+              "minGreedTier": 6,
+              "maxGreedTier": 6,
+              "weight": 100,
+              "value": {
+                "min": 0.12,
+                "max": 0.2,
+                "step": 0.01
+              }
+            },
+            {
+              "minGreedTier": 7,
+              "maxGreedTier": 7,
+              "weight": 100,
+              "value": {
+                "min": 0.13,
+                "max": 0.22,
+                "step": 0.01
+              }
+            },
+            {
+              "minGreedTier": 8,
+              "maxGreedTier": 8,
+              "weight": 100,
+              "value": {
+                "min": 0.14,
+                "max": 0.24,
+                "step": 0.01
+              }
+            },
+            {
+              "minGreedTier": 9,
+              "maxGreedTier": 9,
+              "weight": 100,
+              "value": {
+                "min": 0.15,
+                "max": 0.26,
+                "step": 0.01
+              }
+            },
+            {
+              "minGreedTier": 10,
+              "maxGreedTier": 10,
+              "weight": 100,
+              "value": {
+                "min": 0.17,
+                "max": 0.28,
+                "step": 0.01
+              }
+            },
+            {
+              "minGreedTier": 11,
+              "maxGreedTier": 11,
+              "weight": 100,
+              "value": {
+                "min": 0.18,
+                "max": 0.3,
+                "step": 0.01
+              }
+            },
+            {
+              "minGreedTier": 12,
+              "maxGreedTier": 12,
+              "weight": 100,
+              "value": {
+                "min": 0.19,
+                "max": 0.32,
+                "step": 0.01
+              }
+            },
+            {
+              "minGreedTier": 13,
+              "maxGreedTier": 13,
+              "weight": 100,
+              "value": {
+                "min": 0.2,
+                "max": 0.34,
+                "step": 0.01
+              }
+            },
+            {
+              "minGreedTier": 14,
+              "maxGreedTier": 14,
+              "weight": 100,
+              "value": {
+                "min": 0.21,
+                "max": 0.36,
+                "step": 0.01
+              }
+            },
+            {
+              "minGreedTier": 15,
+              "maxGreedTier": 15,
+              "weight": 100,
+              "value": {
+                "min": 0.23,
+                "max": 0.38,
+                "step": 0.01
+              }
+            },
+            {
+              "minGreedTier": 16,
+              "maxGreedTier": 16,
+              "weight": 100,
+              "value": {
+                "min": 0.24,
+                "max": 0.4,
+                "step": 0.01
+              }
+            },
+            {
+              "minGreedTier": 17,
+              "maxGreedTier": 17,
+              "weight": 100,
+              "value": {
+                "min": 0.25,
+                "max": 0.42,
+                "step": 0.01
+              }
+            },
+            {
+              "minGreedTier": 18,
+              "maxGreedTier": 18,
+              "weight": 100,
+              "value": {
+                "min": 0.26,
+                "max": 0.43,
+                "step": 0.01
+              }
+            },
+            {
+              "minGreedTier": 19,
+              "maxGreedTier": 19,
+              "weight": 100,
+              "value": {
+                "min": 0.27,
+                "max": 0.46,
+                "step": 0.01
+              }
+            },
+            {
+              "minGreedTier": 20,
+              "maxGreedTier": 20,
+              "weight": 100,
+              "value": {
+                "min": 0.28,
+                "max": 0.48,
+                "step": 0.01
+              }
+            },
+            {
+              "minGreedTier": 21,
+              "maxGreedTier": 21,
+              "weight": 100,
+              "value": {
+                "min": 0.3,
+                "max": 0.5,
+                "step": 0.01
+              }
+            },
+            {
+              "minGreedTier": 22,
+              "maxGreedTier": 22,
+              "weight": 100,
+              "value": {
+                "min": 0.31,
+                "max": 0.51,
+                "step": 0.01
+              }
+            },
+            {
+              "minGreedTier": 23,
+              "maxGreedTier": 23,
+              "weight": 100,
+              "value": {
+                "min": 0.32,
+                "max": 0.53,
+                "step": 0.01
+              }
+            },
+            {
+              "minGreedTier": 24,
+              "maxGreedTier": 24,
+              "weight": 100,
+              "value": {
+                "min": 0.33,
+                "max": 0.55,
+                "step": 0.01
+              }
+            },
+            {
+              "minGreedTier": 25,
+              "maxGreedTier": 25,
+              "weight": 100,
+              "value": {
+                "min": 0.34,
+                "max": 0.57,
+                "step": 0.01
+              }
+            },
+            {
+              "minGreedTier": 26,
+              "maxGreedTier": 26,
+              "weight": 100,
+              "value": {
+                "min": 0.36,
+                "max": 0.59,
+                "step": 0.01
+              }
+            },
+            {
+              "minGreedTier": 27,
+              "maxGreedTier": 27,
+              "weight": 100,
+              "value": {
+                "min": 0.37,
+                "max": 0.61,
+                "step": 0.01
+              }
+            },
+            {
+              "minGreedTier": 28,
+              "maxGreedTier": 28,
+              "weight": 100,
+              "value": {
+                "min": 0.38,
+                "max": 0.63,
+                "step": 0.01
+              }
+            },
+            {
+              "minGreedTier": 29,
+              "maxGreedTier": 29,
+              "weight": 100,
+              "value": {
+                "min": 0.39,
+                "max": 0.65,
+                "step": 0.01
+              }
+            },
+            {
+              "minGreedTier": 30,
+              "maxGreedTier": -1,
+              "weight": 100,
+              "value": {
+                "min": 0.4,
+                "max": 0.67,
+                "step": 0.01
+              }
+            }
+          ]
+        }
+      ],
+      "build": "Earth"
+    },
+    "the_vault:etching_big_boom_cluster": {
+      "name": "Bomb Trail",
+      "description": "<white>Big Boom<gray> becomes a trail: for 2 seconds you drop small TNTs where you walk, each going off 1.5 seconds later. Together they deal <white>Big Boom<gray>'s damage <yellow>+%.0fpvalue%",
+      "color": 16777215,
+      "typeGroups": [],
+      "minGreedTier": 1,
+      "attributes": [
+        {
+          "attribute": "the_vault:etching_big_boom_cluster",
+          "group": "EtchingGroup",
+          "identifier": "the_vault:etching_big_boom_cluster",
+          "tags": [],
+          "tiers": [
+            {
+              "minGreedTier": 0,
+              "maxGreedTier": 0,
+              "weight": 100,
+              "value": {
+                "min": 0.36,
+                "max": 0.6,
+                "step": 0.01
+              }
+            },
+            {
+              "minGreedTier": 1,
+              "maxGreedTier": 1,
+              "weight": 100,
+              "value": {
+                "min": 0.36,
+                "max": 0.6,
+                "step": 0.01
+              }
+            },
+            {
+              "minGreedTier": 2,
+              "maxGreedTier": 2,
+              "weight": 100,
+              "value": {
+                "min": 0.42,
+                "max": 0.71,
+                "step": 0.01
+              }
+            },
+            {
+              "minGreedTier": 3,
+              "maxGreedTier": 3,
+              "weight": 100,
+              "value": {
+                "min": 0.5,
+                "max": 0.83,
+                "step": 0.01
+              }
+            },
+            {
+              "minGreedTier": 4,
+              "maxGreedTier": 4,
+              "weight": 100,
+              "value": {
+                "min": 0.57,
+                "max": 0.95,
+                "step": 0.01
+              }
+            },
+            {
+              "minGreedTier": 5,
+              "maxGreedTier": 5,
+              "weight": 100,
+              "value": {
+                "min": 0.64,
+                "max": 1.07,
+                "step": 0.01
+              }
+            },
+            {
+              "minGreedTier": 6,
+              "maxGreedTier": 6,
+              "weight": 100,
+              "value": {
+                "min": 0.71,
+                "max": 1.18,
+                "step": 0.01
+              }
+            },
+            {
+              "minGreedTier": 7,
+              "maxGreedTier": 7,
+              "weight": 100,
+              "value": {
+                "min": 0.78,
+                "max": 1.3,
+                "step": 0.01
+              }
+            },
+            {
+              "minGreedTier": 8,
+              "maxGreedTier": 8,
+              "weight": 100,
+              "value": {
+                "min": 0.86,
+                "max": 1.42,
+                "step": 0.01
+              }
+            },
+            {
+              "minGreedTier": 9,
+              "maxGreedTier": 9,
+              "weight": 100,
+              "value": {
+                "min": 0.92,
+                "max": 1.54,
+                "step": 0.01
+              }
+            },
+            {
+              "minGreedTier": 10,
+              "maxGreedTier": 10,
+              "weight": 100,
+              "value": {
+                "min": 1.0,
+                "max": 1.66,
+                "step": 0.01
+              }
+            },
+            {
+              "minGreedTier": 11,
+              "maxGreedTier": 11,
+              "weight": 100,
+              "value": {
+                "min": 1.07,
+                "max": 1.78,
+                "step": 0.01
+              }
+            },
+            {
+              "minGreedTier": 12,
+              "maxGreedTier": 12,
+              "weight": 100,
+              "value": {
+                "min": 1.14,
+                "max": 1.9,
+                "step": 0.01
+              }
+            },
+            {
+              "minGreedTier": 13,
+              "maxGreedTier": 13,
+              "weight": 100,
+              "value": {
+                "min": 1.21,
+                "max": 2.02,
+                "step": 0.01
+              }
+            },
+            {
+              "minGreedTier": 14,
+              "maxGreedTier": 14,
+              "weight": 100,
+              "value": {
+                "min": 1.28,
+                "max": 2.13,
+                "step": 0.01
+              }
+            },
+            {
+              "minGreedTier": 15,
+              "maxGreedTier": 15,
+              "weight": 100,
+              "value": {
+                "min": 1.36,
+                "max": 2.26,
+                "step": 0.01
+              }
+            },
+            {
+              "minGreedTier": 16,
+              "maxGreedTier": 16,
+              "weight": 100,
+              "value": {
+                "min": 1.42,
+                "max": 2.38,
+                "step": 0.01
+              }
+            },
+            {
+              "minGreedTier": 17,
+              "maxGreedTier": 17,
+              "weight": 100,
+              "value": {
+                "min": 1.5,
+                "max": 2.5,
+                "step": 0.01
+              }
+            },
+            {
+              "minGreedTier": 18,
+              "maxGreedTier": 18,
+              "weight": 100,
+              "value": {
+                "min": 1.56,
+                "max": 2.61,
+                "step": 0.01
+              }
+            },
+            {
+              "minGreedTier": 19,
+              "maxGreedTier": 19,
+              "weight": 100,
+              "value": {
+                "min": 1.64,
+                "max": 2.73,
+                "step": 0.01
+              }
+            },
+            {
+              "minGreedTier": 20,
+              "maxGreedTier": 20,
+              "weight": 100,
+              "value": {
+                "min": 1.71,
+                "max": 2.85,
+                "step": 0.01
+              }
+            },
+            {
+              "minGreedTier": 21,
+              "maxGreedTier": 21,
+              "weight": 100,
+              "value": {
+                "min": 1.78,
+                "max": 2.97,
+                "step": 0.01
+              }
+            },
+            {
+              "minGreedTier": 22,
+              "maxGreedTier": 22,
+              "weight": 100,
+              "value": {
+                "min": 1.85,
+                "max": 3.08,
+                "step": 0.01
+              }
+            },
+            {
+              "minGreedTier": 23,
+              "maxGreedTier": 23,
+              "weight": 100,
+              "value": {
+                "min": 1.92,
+                "max": 3.2,
+                "step": 0.01
+              }
+            },
+            {
+              "minGreedTier": 24,
+              "maxGreedTier": 24,
+              "weight": 100,
+              "value": {
+                "min": 2.0,
+                "max": 3.32,
+                "step": 0.01
+              }
+            },
+            {
+              "minGreedTier": 25,
+              "maxGreedTier": 25,
+              "weight": 100,
+              "value": {
+                "min": 2.06,
+                "max": 3.44,
+                "step": 0.01
+              }
+            },
+            {
+              "minGreedTier": 26,
+              "maxGreedTier": 26,
+              "weight": 100,
+              "value": {
+                "min": 2.13,
+                "max": 3.56,
+                "step": 0.01
+              }
+            },
+            {
+              "minGreedTier": 27,
+              "maxGreedTier": 27,
+              "weight": 100,
+              "value": {
+                "min": 2.21,
+                "max": 3.68,
+                "step": 0.01
+              }
+            },
+            {
+              "minGreedTier": 28,
+              "maxGreedTier": 28,
+              "weight": 100,
+              "value": {
+                "min": 2.28,
+                "max": 3.8,
+                "step": 0.01
+              }
+            },
+            {
+              "minGreedTier": 29,
+              "maxGreedTier": 29,
+              "weight": 100,
+              "value": {
+                "min": 2.35,
+                "max": 3.92,
+                "step": 0.01
+              }
+            },
+            {
+              "minGreedTier": 30,
+              "maxGreedTier": -1,
+              "weight": 100,
+              "value": {
+                "min": 2.42,
+                "max": 4.04,
+                "step": 0.01
+              }
+            }
+          ]
+        }
+      ],
+      "build": "Earth"
+    },
+    "the_vault:etching_shield_throw_rebound": {
+      "name": "Ping Pong",
+      "description": "<white>Shield Throw<gray> can hit the same mob up to <yellow>%dvalue <gray>times when no other mob is in reach",
+      "color": 16777215,
+      "typeGroups": [],
+      "minGreedTier": 1,
+      "build": "Bulwark",
+      "attributes": [
+        {
+          "attribute": "the_vault:etching_shield_throw_rebound",
+          "group": "EtchingGroup",
+          "identifier": "the_vault:etching_shield_throw_rebound",
+          "tags": [],
+          "tiers": [
+            {
+              "minGreedTier": 0,
+              "maxGreedTier": 0,
+              "weight": 100,
+              "value": {
+                "min": 2,
+                "max": 3,
+                "step": 1
+              }
+            },
+            {
+              "minGreedTier": 1,
+              "maxGreedTier": 1,
+              "weight": 100,
+              "value": {
+                "min": 2,
+                "max": 3,
+                "step": 1
+              }
+            },
+            {
+              "minGreedTier": 2,
+              "maxGreedTier": 2,
+              "weight": 100,
+              "value": {
+                "min": 2,
+                "max": 3,
+                "step": 1
+              }
+            },
+            {
+              "minGreedTier": 3,
+              "maxGreedTier": 3,
+              "weight": 100,
+              "value": {
+                "min": 2,
+                "max": 3,
+                "step": 1
+              }
+            },
+            {
+              "minGreedTier": 4,
+              "maxGreedTier": 4,
+              "weight": 100,
+              "value": {
+                "min": 2,
+                "max": 3,
+                "step": 1
+              }
+            },
+            {
+              "minGreedTier": 5,
+              "maxGreedTier": 5,
+              "weight": 100,
+              "value": {
+                "min": 2,
+                "max": 3,
+                "step": 1
+              }
+            },
+            {
+              "minGreedTier": 6,
+              "maxGreedTier": 6,
+              "weight": 100,
+              "value": {
+                "min": 2,
+                "max": 4,
+                "step": 1
+              }
+            },
+            {
+              "minGreedTier": 7,
+              "maxGreedTier": 7,
+              "weight": 100,
+              "value": {
+                "min": 2,
+                "max": 4,
+                "step": 1
+              }
+            },
+            {
+              "minGreedTier": 8,
+              "maxGreedTier": 8,
+              "weight": 100,
+              "value": {
+                "min": 2,
+                "max": 4,
+                "step": 1
+              }
+            },
+            {
+              "minGreedTier": 9,
+              "maxGreedTier": 9,
+              "weight": 100,
+              "value": {
+                "min": 2,
+                "max": 4,
+                "step": 1
+              }
+            },
+            {
+              "minGreedTier": 10,
+              "maxGreedTier": 10,
+              "weight": 100,
+              "value": {
+                "min": 2,
+                "max": 4,
+                "step": 1
+              }
+            },
+            {
+              "minGreedTier": 11,
+              "maxGreedTier": 11,
+              "weight": 100,
+              "value": {
+                "min": 2,
+                "max": 4,
+                "step": 1
+              }
+            },
+            {
+              "minGreedTier": 12,
+              "maxGreedTier": 12,
+              "weight": 100,
+              "value": {
+                "min": 3,
+                "max": 4,
+                "step": 1
+              }
+            },
+            {
+              "minGreedTier": 13,
+              "maxGreedTier": 13,
+              "weight": 100,
+              "value": {
+                "min": 3,
+                "max": 4,
+                "step": 1
+              }
+            },
+            {
+              "minGreedTier": 14,
+              "maxGreedTier": 14,
+              "weight": 100,
+              "value": {
+                "min": 3,
+                "max": 4,
+                "step": 1
+              }
+            },
+            {
+              "minGreedTier": 15,
+              "maxGreedTier": 15,
+              "weight": 100,
+              "value": {
+                "min": 3,
+                "max": 4,
+                "step": 1
+              }
+            },
+            {
+              "minGreedTier": 16,
+              "maxGreedTier": 16,
+              "weight": 100,
+              "value": {
+                "min": 3,
+                "max": 4,
+                "step": 1
+              }
+            },
+            {
+              "minGreedTier": 17,
+              "maxGreedTier": 17,
+              "weight": 100,
+              "value": {
+                "min": 3,
+                "max": 4,
+                "step": 1
+              }
+            },
+            {
+              "minGreedTier": 18,
+              "maxGreedTier": 18,
+              "weight": 100,
+              "value": {
+                "min": 3,
+                "max": 5,
+                "step": 1
+              }
+            },
+            {
+              "minGreedTier": 19,
+              "maxGreedTier": 19,
+              "weight": 100,
+              "value": {
+                "min": 3,
+                "max": 5,
+                "step": 1
+              }
+            },
+            {
+              "minGreedTier": 20,
+              "maxGreedTier": 20,
+              "weight": 100,
+              "value": {
+                "min": 3,
+                "max": 5,
+                "step": 1
+              }
+            },
+            {
+              "minGreedTier": 21,
+              "maxGreedTier": 21,
+              "weight": 100,
+              "value": {
+                "min": 3,
+                "max": 5,
+                "step": 1
+              }
+            },
+            {
+              "minGreedTier": 22,
+              "maxGreedTier": 22,
+              "weight": 100,
+              "value": {
+                "min": 3,
+                "max": 5,
+                "step": 1
+              }
+            },
+            {
+              "minGreedTier": 23,
+              "maxGreedTier": 23,
+              "weight": 100,
+              "value": {
+                "min": 3,
+                "max": 5,
+                "step": 1
+              }
+            },
+            {
+              "minGreedTier": 24,
+              "maxGreedTier": 24,
+              "weight": 100,
+              "value": {
+                "min": 4,
+                "max": 5,
+                "step": 1
+              }
+            },
+            {
+              "minGreedTier": 25,
+              "maxGreedTier": 25,
+              "weight": 100,
+              "value": {
+                "min": 4,
+                "max": 5,
+                "step": 1
+              }
+            },
+            {
+              "minGreedTier": 26,
+              "maxGreedTier": 26,
+              "weight": 100,
+              "value": {
+                "min": 4,
+                "max": 5,
+                "step": 1
+              }
+            },
+            {
+              "minGreedTier": 27,
+              "maxGreedTier": 27,
+              "weight": 100,
+              "value": {
+                "min": 4,
+                "max": 5,
+                "step": 1
+              }
+            },
+            {
+              "minGreedTier": 28,
+              "maxGreedTier": 28,
+              "weight": 100,
+              "value": {
+                "min": 4,
+                "max": 5,
+                "step": 1
+              }
+            },
+            {
+              "minGreedTier": 29,
+              "maxGreedTier": 29,
+              "weight": 100,
+              "value": {
+                "min": 4,
+                "max": 5,
+                "step": 1
+              }
+            },
+            {
+              "minGreedTier": 30,
+              "maxGreedTier": -1,
+              "weight": 100,
+              "value": {
+                "min": 4,
+                "max": 5,
+                "step": 1
+              }
+            }
+          ]
+        }
+      ]
+    },
+    "the_vault:etching_battering_ram_charger": {
+      "name": "Charger",
+      "description": "<white>Battering Ram<gray> wall slams deal <yellow>+%.0fpvalue% <gray>damage for every block you charged first",
+      "color": 16777215,
+      "typeGroups": [],
+      "minGreedTier": 1,
+      "build": "Bulwark",
+      "attributes": [
+        {
+          "attribute": "the_vault:etching_battering_ram_charger",
+          "group": "EtchingGroup",
+          "identifier": "the_vault:etching_battering_ram_charger",
+          "tags": [],
+          "tiers": [
+            {
+              "minGreedTier": 0,
+              "maxGreedTier": 0,
+              "weight": 100,
+              "value": {
+                "min": 0.11,
+                "max": 0.19,
+                "step": 0.01
+              }
+            },
+            {
+              "minGreedTier": 1,
+              "maxGreedTier": 1,
+              "weight": 100,
+              "value": {
+                "min": 0.11,
+                "max": 0.19,
+                "step": 0.01
+              }
+            },
+            {
+              "minGreedTier": 2,
+              "maxGreedTier": 2,
+              "weight": 100,
+              "value": {
+                "min": 0.13,
+                "max": 0.22,
+                "step": 0.01
+              }
+            },
+            {
+              "minGreedTier": 3,
+              "maxGreedTier": 3,
+              "weight": 100,
+              "value": {
+                "min": 0.15,
+                "max": 0.26,
+                "step": 0.01
+              }
+            },
+            {
+              "minGreedTier": 4,
+              "maxGreedTier": 4,
+              "weight": 100,
+              "value": {
+                "min": 0.18,
+                "max": 0.3,
+                "step": 0.01
+              }
+            },
+            {
+              "minGreedTier": 5,
+              "maxGreedTier": 5,
+              "weight": 100,
+              "value": {
+                "min": 0.2,
+                "max": 0.33,
+                "step": 0.01
+              }
+            },
+            {
+              "minGreedTier": 6,
+              "maxGreedTier": 6,
+              "weight": 100,
+              "value": {
+                "min": 0.22,
+                "max": 0.37,
+                "step": 0.01
+              }
+            },
+            {
+              "minGreedTier": 7,
+              "maxGreedTier": 7,
+              "weight": 100,
+              "value": {
+                "min": 0.24,
+                "max": 0.41,
+                "step": 0.01
+              }
+            },
+            {
+              "minGreedTier": 8,
+              "maxGreedTier": 8,
+              "weight": 100,
+              "value": {
+                "min": 0.27,
+                "max": 0.45,
+                "step": 0.01
+              }
+            },
+            {
+              "minGreedTier": 9,
+              "maxGreedTier": 9,
+              "weight": 100,
+              "value": {
+                "min": 0.29,
+                "max": 0.48,
+                "step": 0.01
+              }
+            },
+            {
+              "minGreedTier": 10,
+              "maxGreedTier": 10,
+              "weight": 100,
+              "value": {
+                "min": 0.31,
+                "max": 0.52,
+                "step": 0.01
+              }
+            },
+            {
+              "minGreedTier": 11,
+              "maxGreedTier": 11,
+              "weight": 100,
+              "value": {
+                "min": 0.33,
+                "max": 0.56,
+                "step": 0.01
+              }
+            },
+            {
+              "minGreedTier": 12,
+              "maxGreedTier": 12,
+              "weight": 100,
+              "value": {
+                "min": 0.35,
+                "max": 0.59,
+                "step": 0.01
+              }
+            },
+            {
+              "minGreedTier": 13,
+              "maxGreedTier": 13,
+              "weight": 100,
+              "value": {
+                "min": 0.38,
+                "max": 0.63,
+                "step": 0.01
+              }
+            },
+            {
+              "minGreedTier": 14,
+              "maxGreedTier": 14,
+              "weight": 100,
+              "value": {
+                "min": 0.4,
+                "max": 0.67,
+                "step": 0.01
+              }
+            },
+            {
+              "minGreedTier": 15,
+              "maxGreedTier": 15,
+              "weight": 100,
+              "value": {
+                "min": 0.42,
+                "max": 0.7,
+                "step": 0.01
+              }
+            },
+            {
+              "minGreedTier": 16,
+              "maxGreedTier": 16,
+              "weight": 100,
+              "value": {
+                "min": 0.45,
+                "max": 0.74,
+                "step": 0.01
+              }
+            },
+            {
+              "minGreedTier": 17,
+              "maxGreedTier": 17,
+              "weight": 100,
+              "value": {
+                "min": 0.47,
+                "max": 0.78,
+                "step": 0.01
+              }
+            },
+            {
+              "minGreedTier": 18,
+              "maxGreedTier": 18,
+              "weight": 100,
+              "value": {
+                "min": 0.49,
+                "max": 0.81,
+                "step": 0.01
+              }
+            },
+            {
+              "minGreedTier": 19,
+              "maxGreedTier": 19,
+              "weight": 100,
+              "value": {
+                "min": 0.51,
+                "max": 0.85,
+                "step": 0.01
+              }
+            },
+            {
+              "minGreedTier": 20,
+              "maxGreedTier": 20,
+              "weight": 100,
+              "value": {
+                "min": 0.53,
+                "max": 0.89,
+                "step": 0.01
+              }
+            },
+            {
+              "minGreedTier": 21,
+              "maxGreedTier": 21,
+              "weight": 100,
+              "value": {
+                "min": 0.56,
+                "max": 0.93,
+                "step": 0.01
+              }
+            },
+            {
+              "minGreedTier": 22,
+              "maxGreedTier": 22,
+              "weight": 100,
+              "value": {
+                "min": 0.58,
+                "max": 0.96,
+                "step": 0.01
+              }
+            },
+            {
+              "minGreedTier": 23,
+              "maxGreedTier": 23,
+              "weight": 100,
+              "value": {
+                "min": 0.6,
+                "max": 1.0,
+                "step": 0.01
+              }
+            },
+            {
+              "minGreedTier": 24,
+              "maxGreedTier": 24,
+              "weight": 100,
+              "value": {
+                "min": 0.62,
+                "max": 1.04,
+                "step": 0.01
+              }
+            },
+            {
+              "minGreedTier": 25,
+              "maxGreedTier": 25,
+              "weight": 100,
+              "value": {
+                "min": 0.65,
+                "max": 1.07,
+                "step": 0.01
+              }
+            },
+            {
+              "minGreedTier": 26,
+              "maxGreedTier": 26,
+              "weight": 100,
+              "value": {
+                "min": 0.67,
+                "max": 1.11,
+                "step": 0.01
+              }
+            },
+            {
+              "minGreedTier": 27,
+              "maxGreedTier": 27,
+              "weight": 100,
+              "value": {
+                "min": 0.69,
+                "max": 1.15,
+                "step": 0.01
+              }
+            },
+            {
+              "minGreedTier": 28,
+              "maxGreedTier": 28,
+              "weight": 100,
+              "value": {
+                "min": 0.71,
+                "max": 1.19,
+                "step": 0.01
+              }
+            },
+            {
+              "minGreedTier": 29,
+              "maxGreedTier": 29,
+              "weight": 100,
+              "value": {
+                "min": 0.73,
+                "max": 1.22,
+                "step": 0.01
+              }
+            },
+            {
+              "minGreedTier": 30,
+              "maxGreedTier": -1,
+              "weight": 100,
+              "value": {
+                "min": 0.76,
+                "max": 1.26,
+                "step": 0.01
+              }
+            }
+          ]
+        }
+      ]
+    },
+    "the_vault:etching_shield_stun": {
+      "name": "Concussion",
+      "description": "<white>Shield Throw<gray> and <white>Battering Ram<gray> hits have a <yellow>%.0fpvalue% <gray>chance to stun mobs for 1.5 seconds",
+      "color": 16777215,
+      "typeGroups": [],
+      "minGreedTier": 1,
+      "build": "Bulwark",
+      "attributes": [
+        {
+          "attribute": "the_vault:etching_shield_stun",
+          "group": "EtchingGroup",
+          "identifier": "the_vault:etching_shield_stun",
+          "tags": [],
+          "tiers": [
+            {
+              "minGreedTier": 0,
+              "maxGreedTier": 0,
+              "weight": 100,
+              "value": {
+                "min": 0.2,
+                "max": 0.35,
+                "step": 0.01
+              }
+            },
+            {
+              "minGreedTier": 1,
+              "maxGreedTier": 1,
+              "weight": 100,
+              "value": {
+                "min": 0.21,
+                "max": 0.37,
+                "step": 0.01
+              }
+            },
+            {
+              "minGreedTier": 2,
+              "maxGreedTier": 2,
+              "weight": 100,
+              "value": {
+                "min": 0.23,
+                "max": 0.39,
+                "step": 0.01
+              }
+            },
+            {
+              "minGreedTier": 3,
+              "maxGreedTier": 3,
+              "weight": 100,
+              "value": {
+                "min": 0.24,
+                "max": 0.4,
+                "step": 0.01
+              }
+            },
+            {
+              "minGreedTier": 4,
+              "maxGreedTier": 4,
+              "weight": 100,
+              "value": {
+                "min": 0.25,
+                "max": 0.42,
+                "step": 0.01
+              }
+            },
+            {
+              "minGreedTier": 5,
+              "maxGreedTier": 5,
+              "weight": 100,
+              "value": {
+                "min": 0.27,
+                "max": 0.44,
+                "step": 0.01
+              }
+            },
+            {
+              "minGreedTier": 6,
+              "maxGreedTier": 6,
+              "weight": 100,
+              "value": {
+                "min": 0.28,
+                "max": 0.46,
+                "step": 0.01
+              }
+            },
+            {
+              "minGreedTier": 7,
+              "maxGreedTier": 7,
+              "weight": 100,
+              "value": {
+                "min": 0.29,
+                "max": 0.48,
+                "step": 0.01
+              }
+            },
+            {
+              "minGreedTier": 8,
+              "maxGreedTier": 8,
+              "weight": 100,
+              "value": {
+                "min": 0.31,
+                "max": 0.5,
+                "step": 0.01
+              }
+            },
+            {
+              "minGreedTier": 9,
+              "maxGreedTier": 9,
+              "weight": 100,
+              "value": {
+                "min": 0.32,
+                "max": 0.52,
+                "step": 0.01
+              }
+            },
+            {
+              "minGreedTier": 10,
+              "maxGreedTier": 10,
+              "weight": 100,
+              "value": {
+                "min": 0.33,
+                "max": 0.53,
+                "step": 0.01
+              }
+            },
+            {
+              "minGreedTier": 11,
+              "maxGreedTier": 11,
+              "weight": 100,
+              "value": {
+                "min": 0.35,
+                "max": 0.55,
+                "step": 0.01
+              }
+            },
+            {
+              "minGreedTier": 12,
+              "maxGreedTier": 12,
+              "weight": 100,
+              "value": {
+                "min": 0.36,
+                "max": 0.57,
+                "step": 0.01
+              }
+            },
+            {
+              "minGreedTier": 13,
+              "maxGreedTier": 13,
+              "weight": 100,
+              "value": {
+                "min": 0.37,
+                "max": 0.59,
+                "step": 0.01
+              }
+            },
+            {
+              "minGreedTier": 14,
+              "maxGreedTier": 14,
+              "weight": 100,
+              "value": {
+                "min": 0.39,
+                "max": 0.61,
+                "step": 0.01
+              }
+            },
+            {
+              "minGreedTier": 15,
+              "maxGreedTier": 15,
+              "weight": 100,
+              "value": {
+                "min": 0.4,
+                "max": 0.62,
+                "step": 0.01
+              }
+            },
+            {
+              "minGreedTier": 16,
+              "maxGreedTier": 16,
+              "weight": 100,
+              "value": {
+                "min": 0.41,
+                "max": 0.64,
+                "step": 0.01
+              }
+            },
+            {
+              "minGreedTier": 17,
+              "maxGreedTier": 17,
+              "weight": 100,
+              "value": {
+                "min": 0.43,
+                "max": 0.66,
+                "step": 0.01
+              }
+            },
+            {
+              "minGreedTier": 18,
+              "maxGreedTier": 18,
+              "weight": 100,
+              "value": {
+                "min": 0.44,
+                "max": 0.68,
+                "step": 0.01
+              }
+            },
+            {
+              "minGreedTier": 19,
+              "maxGreedTier": 19,
+              "weight": 100,
+              "value": {
+                "min": 0.45,
+                "max": 0.7,
+                "step": 0.01
+              }
+            },
+            {
+              "minGreedTier": 20,
+              "maxGreedTier": 20,
+              "weight": 100,
+              "value": {
+                "min": 0.47,
+                "max": 0.72,
+                "step": 0.01
+              }
+            },
+            {
+              "minGreedTier": 21,
+              "maxGreedTier": 21,
+              "weight": 100,
+              "value": {
+                "min": 0.48,
+                "max": 0.73,
+                "step": 0.01
+              }
+            },
+            {
+              "minGreedTier": 22,
+              "maxGreedTier": 22,
+              "weight": 100,
+              "value": {
+                "min": 0.49,
+                "max": 0.75,
+                "step": 0.01
+              }
+            },
+            {
+              "minGreedTier": 23,
+              "maxGreedTier": 23,
+              "weight": 100,
+              "value": {
+                "min": 0.51,
+                "max": 0.77,
+                "step": 0.01
+              }
+            },
+            {
+              "minGreedTier": 24,
+              "maxGreedTier": 24,
+              "weight": 100,
+              "value": {
+                "min": 0.52,
+                "max": 0.79,
+                "step": 0.01
+              }
+            },
+            {
+              "minGreedTier": 25,
+              "maxGreedTier": 25,
+              "weight": 100,
+              "value": {
+                "min": 0.53,
+                "max": 0.81,
+                "step": 0.01
+              }
+            },
+            {
+              "minGreedTier": 26,
+              "maxGreedTier": 26,
+              "weight": 100,
+              "value": {
+                "min": 0.55,
+                "max": 0.83,
+                "step": 0.01
+              }
+            },
+            {
+              "minGreedTier": 27,
+              "maxGreedTier": 27,
+              "weight": 100,
+              "value": {
+                "min": 0.56,
+                "max": 0.84,
+                "step": 0.01
+              }
+            },
+            {
+              "minGreedTier": 28,
+              "maxGreedTier": 28,
+              "weight": 100,
+              "value": {
+                "min": 0.57,
+                "max": 0.86,
+                "step": 0.01
+              }
+            },
+            {
+              "minGreedTier": 29,
+              "maxGreedTier": 29,
+              "weight": 100,
+              "value": {
+                "min": 0.59,
+                "max": 0.88,
+                "step": 0.01
+              }
+            },
+            {
+              "minGreedTier": 30,
+              "maxGreedTier": -1,
+              "weight": 100,
+              "value": {
+                "min": 0.6,
+                "max": 0.9,
+                "step": 0.01
+              }
+            }
+          ]
+        }
+      ]
     },
     "the_vault:etching_stonefall_damage": {
       "name": "Stompa",
@@ -46754,7 +48724,7 @@
     },
     "the_vault:etching_rail_streak": {
       "name": "Marksman",
-      "description": "<gray>Each <white>Rail<gray> hit on the same mob in a row adds <yellow>%.0fpvalue% <gray>damage to the next one, up to 5 times. A miss resets it",
+      "description": "<gray>Each <white>Rail<gray> hit on the same mob in a row adds <yellow>%.0fpvalue% <gray>damage to the next one, up to 5 times",
       "color": 16777215,
       "typeGroups": [],
       "minGreedTier": 1,
@@ -47082,7 +49052,7 @@
     },
     "the_vault:etching_fireshot_streak": {
       "name": "Heat Up",
-      "description": "<gray>Each <white>Fireshot<gray> hit on the same mob in a row adds <yellow>%.0fpvalue% <gray>damage to the next one, up to 10 times. A miss resets it",
+      "description": "<gray>Each <white>Fireshot<gray> hit on the same mob in a row adds <yellow>%.0fpvalue% <gray>damage to the next one, up to 10 times",
       "color": 16777215,
       "typeGroups": [],
       "minGreedTier": 1,
@@ -47738,7 +49708,7 @@
     },
     "the_vault:etching_orb_static_field": {
       "name": "Static Field",
-      "description": "<white>Ball Lightning<gray> hits on the same mob within 4 seconds of the last one stack up, each stack adding <yellow>+%.0fpvalue% <gray>damage, up to 5 stacks",
+      "description": "<gray>Each <white>Ball Lightning<gray> hit on the same mob within 4 seconds adds <yellow>+%.0fpvalue% <gray>damage, up to 5 stacks",
       "color": 16777215,
       "typeGroups": [],
       "minGreedTier": 1,
@@ -48066,7 +50036,7 @@
     },
     "the_vault:etching_counterstrike": {
       "name": "Counterstrike",
-      "description": "<gray>After you block a hit, a <white>Dash<gray>, <white>Bullet<gray> or <white>Warp<gray> within 2 seconds makes your next melee hit deal <yellow>+%.0fpvalue% <gray>damage. Your <white>Dash<gray>, <white>Bullet<gray> and <white>Warp<gray> cooldowns are tripled",
+      "description": "<gray>After you block a hit, a <white>Dash<gray>, <white>Bullet<gray> or <white>Warp<gray> within 2 seconds makes your next melee hit deal <yellow>+%.0fpvalue% <gray>damage, but their cooldowns are tripled",
       "color": 16777215,
       "typeGroups": [],
       "minGreedTier": 1,
@@ -48722,7 +50692,7 @@
     },
     "the_vault:etching_hit_spread": {
       "name": "Brace",
-      "description": "<gray>Damage from a single hit above <yellow>%.0fcvalue% <gray>of your max health is spread over the next 4 seconds instead of landing at once",
+      "description": "<gray>Damage from a single hit above <yellow>%.0fcvalue% <gray>of your max health is spread over the next 4 seconds",
       "color": 16777215,
       "typeGroups": [],
       "minGreedTier": 1,
@@ -50034,7 +52004,7 @@
     },
     "the_vault:etching_clouded": {
       "name": "Clouded",
-      "description": "<gray>Mobs standing in any <white>Healing<gray>, <white>Poison<gray> or <white>Chilling Cloud<gray>, yours or a teammate's, take <yellow>+%.0fpvalueA% <gray>damage from your attacks and <yellow>+%.0fpvalueB% <gray>from your abilities",
+      "description": "<gray>Mobs standing in any <white>Healing<gray>, <white>Poison<gray> or <white>Chilling Cloud<gray> take <yellow>+%.0fpvalueA% <gray>damage from your attacks and <yellow>+%.0fpvalueB% <gray>from your abilities",
       "color": 16777215,
       "typeGroups": [],
       "minGreedTier": 1,
@@ -50907,7 +52877,7 @@
     },
     "the_vault:etching_toxic_vial_catalyst": {
       "name": "Catalyst",
-      "description": "<white>Toxic Vial<gray> shatters as soon as it touches a mob carrying your poison and sets off your <white>Poison Nova<gray>, <white>Toxic Vial<gray> and <white>Venomfire<gray> poison on the mobs it hits: the poison damage left lands at once, plus <yellow>%.0fpvalue% <gray>of it, then they are poisoned again",
+      "description": "<white>Toxic Vial<gray> sets off your <white>Poison Nova<gray>, <white>Toxic Vial<gray> and <white>Venomfire<gray> poison on the mobs it hits, dealing the poison left at once with <yellow>+%.0fpvalue% <gray>damage",
       "color": 16777215,
       "typeGroups": [],
       "minGreedTier": 1,
@@ -51235,7 +53205,7 @@
     },
     "the_vault:etching_poison_fester": {
       "name": "Fester",
-      "description": "<gray>Poison from your <white>Poison Nova<gray>, <white>Toxic Vial<gray> and <white>Venomfire<gray> deals <yellow>+%.0fpvalue% <gray>damage for every second the mob has stayed poisoned by you, up to 10 seconds. Poisoning it again keeps the count going",
+      "description": "<gray>Poison from your <white>Poison Nova<gray>, <white>Toxic Vial<gray> and <white>Venomfire<gray> deals <yellow>+%.0fpvalue% <gray>damage for every second the mob has stayed poisoned by you, up to 10 seconds",
       "color": 16777215,
       "typeGroups": [],
       "minGreedTier": 1,
