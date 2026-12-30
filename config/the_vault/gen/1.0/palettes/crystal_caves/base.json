@@ -97,6 +97,7 @@
                             "the_vault:ore_painite[type=vault_stone,generated=true]": 40,
                             "the_vault:ore_larimar[type=vault_stone,generated=true]": 40,
                             "the_vault:ore_black_opal[type=vault_stone,generated=true]": 10,
+                            "the_vault:wutodie[type=vault_stone,generated=true]": 10,
                             "the_vault:ore_iskallium[type=vault_stone,generated=true]": 3,
                             "the_vault:ore_gorginite[type=vault_stone,generated=true]": 3,
                             "the_vault:ore_ashium[type=vault_stone,generated=true]": 3,

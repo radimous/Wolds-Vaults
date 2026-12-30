@@ -13,6 +13,7 @@
                     "the_vault:ore_alexandrite[type=stone,generated=true]": 40,
                     "the_vault:ore_painite[type=stone,generated=true]": 40,
                     "the_vault:ore_black_opal[type=stone,generated=true]": 10,
+                    "the_vault:wutodie[type=vault_stone,generated=true]": 10,
                     "the_vault:ore_iskallium[type=stone,generated=true]": 3,
                     "the_vault:ore_gorginite[type=stone,generated=true]": 3,
                     "the_vault:ore_ashium[type=stone,generated=true]": 3,
