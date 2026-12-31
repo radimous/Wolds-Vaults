@@ -62,7 +62,7 @@
           "icon": "the_vault:gui/abilities/mega_jump"
         },
         "Mega_Jump_Break_Down": {
-          "icon": "the_vault:gui/abilities/mega_jump_break_down"
+          "icon": "the_vault:gui/abilities/mega_jump_springboard"
         },
         "Levitate": {
           "icon": "woldsvaults:gui/abilities/levitate"
@@ -364,8 +364,8 @@
         "Earthquake_Singularity": {
           "icon": "the_vault:gui/abilities/singularity"
         },
-        "Earthquake_Tremor": {
-          "icon": "the_vault:gui/abilities/tremor"
+        "Earthquake_Big_Boom": {
+          "icon": "the_vault:gui/abilities/big_boom"
         }
       }
     },
@@ -385,8 +385,8 @@
       }
     },
     "Fangs": {
-      "x": 35,
-      "y": 265,
+      "x": 420,
+      "y": 17,
       "specializationStyles": {
         "Fangs_Base": {
           "icon": "woldsvaults:gui/abilities/wall_of_fangs"
@@ -397,8 +397,8 @@
       }
     },
     "UltimateShield": {
-      "x": 70,
-      "y": 265,
+      "x": 350,
+      "y": -100,
       "specializationStyles": {
         "UltimateShield_Base": {
           "icon": "woldsvaults:gui/abilities/ultimate_shield"
