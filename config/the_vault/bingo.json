@@ -45073,6 +45073,7 @@
               "renderer": {
                 "type": "bingo",
                 "name": "Rapidly Kill Horde Mobs",
+                "text": "Kill {target} horde mobs within {window} seconds",
                 "icon": "the_vault:textures/gui/bingo/rapidhorde.png"
               },
               "weight": 100.0
@@ -45123,6 +45124,7 @@
               "renderer": {
                 "type": "bingo",
                 "name": "Rapidly Kill Assassins",
+                "text": "Kill {target} assassins within {window} seconds",
                 "icon": "the_vault:textures/gui/bingo/rapidassassin.png"
               },
               "weight": 100.0
