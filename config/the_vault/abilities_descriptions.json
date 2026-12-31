@@ -861,7 +861,7 @@
     "Shield_Bash": {
       "description": [
         {
-          "text": "Dash forward and bash mobs with your shield, dealing an amount of ",
+          "text": "Throw your shield. It bounces between mobs in front of you, dealing more ",
           "color": "$text"
         },
         {
@@ -869,31 +869,7 @@
           "color": "$damage"
         },
         {
-          "text": " in a ",
-          "color": "$text"
-        },
-        {
-          "text": "cone",
-          "color": "$radius"
-        },
-        {
-          "text": " in front of you. Mobs hit by the bash can be ",
-          "color": "$text"
-        },
-        {
-          "text": "stunned",
-          "color": "$stun"
-        },
-        {
-          "text": " and ",
-          "color": "$text"
-        },
-        {
-          "text": "knocked back",
-          "color": "$knockback"
-        },
-        {
-          "text": ", with increasing stun chance and knockback strength based on your ",
+          "text": " with every bounce, then flies back to you. More ",
           "color": "$text"
         },
         {
@@ -901,27 +877,7 @@
           "color": "$chance"
         },
         {
-          "text": ".\n\n",
-          "color": "$text"
-        },
-        {
-          "text": "Each mob hit refunds ",
-          "color": "$text"
-        },
-        {
-          "text": "1 second of cooldown",
-          "color": "$cooldown"
-        },
-        {
-          "text": ", up to ",
-          "color": "$text"
-        },
-        {
-          "text": "80%",
-          "color": "$chance"
-        },
-        {
-          "text": " of the total cooldown.\n\n",
+          "text": " gives more bounces and damage. You can't block while it's out.\n\n",
           "color": "$text"
         },
         {
@@ -933,17 +889,15 @@
         "manaCost",
         "cooldown",
         "damage",
-        "adjustedRadius",
-        "knockback",
-        "stunChance"
+        "numberOfBounces",
+        "bounceRamp"
       ],
       "next": [
         "manaCost",
         "cooldown",
         "damage",
-        "adjustedRadius",
-        "knockback",
-        "stunChance"
+        "numberOfBounces",
+        "bounceRamp"
       ]
     },
     "Mana_Shield_Base": {
@@ -1207,7 +1161,7 @@
           "color": "$range"
         },
         {
-          "text": ". Sprint into it to carry your run into a long leap. Your own jump never gives you fall damage.\n\n",
+          "text": ", or into a long leap while sprinting.\n\n",
           "color": "$text"
         },
         {
@@ -1253,7 +1207,7 @@
           "color": "$range"
         },
         {
-          "text": " when you step on it, with no fall damage. Sneak to walk across without bouncing. The cooldown starts when it folds away.\n\n",
+          "text": " on it, with no fall damage.\n\n",
           "color": "$text"
         },
         {
@@ -1371,7 +1325,7 @@
           "color": "$duration"
         },
         {
-          "text": ". Your poison stacks up to 3 times on a mob, a 4th cast replaces the oldest.\n\n",
+          "text": ". Stacks up to 3 times.\n\n",
           "color": "$text"
         },
         {
@@ -2827,7 +2781,7 @@
           "color": "$text"
         },
         {
-          "text": " while it is on burns you out: it can't be turned on again for ",
+          "text": " locks it for ",
           "color": "$text"
         },
         {
@@ -2835,7 +2789,7 @@
           "color": "$duration"
         },
         {
-          "text": ", and Cooldown Speed doesn't shorten that. Turning it off yourself keeps the normal cooldown.",
+          "text": ".",
           "color": "$text"
         },
         {
@@ -2867,15 +2821,39 @@
           "color": "$name"
         },
         {
-          "text": " will give you hardened skin, giving you a ",
+          "text": " increases your ",
           "color": "$text"
         },
         {
-          "text": " chance to stun mobs",
-          "color": "$chance"
+          "text": "Armour",
+          "color": "$gearArmour"
         },
         {
-          "text": " when getting hit.",
+          "text": " and ",
+          "color": "$text"
+        },
+        {
+          "text": "Knockback Resistance",
+          "color": "$knockback"
+        },
+        {
+          "text": ", and your ",
+          "color": "$text"
+        },
+        {
+          "text": "blocks",
+          "color": "$blocks"
+        },
+        {
+          "text": " can ",
+          "color": "$text"
+        },
+        {
+          "text": "stun",
+          "color": "$stun"
+        },
+        {
+          "text": " the attacker.",
           "color": "$text"
         },
         {
@@ -2884,15 +2862,19 @@
         }
       ],
       "current": [
+        "armourIncrease",
         "stunChance",
+        "stunDuration",
+        "knockbackResistanceIncrease",
         "manaCostPerSecond",
-        "additionalManaPerHit",
         "cooldown"
       ],
       "next": [
+        "armourIncrease",
         "stunChance",
+        "stunDuration",
+        "knockbackResistanceIncrease",
         "manaCostPerSecond",
-        "additionalManaPerHit",
         "cooldown"
       ]
     },
@@ -2907,15 +2889,31 @@
           "color": "$name"
         },
         {
-          "text": " will increase your",
+          "text": " increases your ",
           "color": "$text"
         },
         {
           "text": " Thorns Damage",
-          "color": "$damage"
+          "color": "$gearThorns"
         },
         {
-          "text": ".",
+          "text": " and ",
+          "color": "$text"
+        },
+        {
+          "text": "Knockback Resistance",
+          "color": "$knockback"
+        },
+        {
+          "text": ", and builds up ",
+          "color": "$text"
+        },
+        {
+          "text": "needles",
+          "color": "$quillCount"
+        },
+        {
+          "text": " when you get hit. Turning it off releases them on mobs around you.",
           "color": "$text"
         },
         {
@@ -2925,11 +2923,19 @@
       ],
       "current": [
         "additionalThornsDamage",
+        "maxNeedles",
+        "releaseDamage",
+        "adjustedRadius",
+        "knockbackResistanceIncrease",
         "manaCostPerSecond",
         "cooldown"
       ],
       "next": [
         "additionalThornsDamage",
+        "maxNeedles",
+        "releaseDamage",
+        "adjustedRadius",
+        "knockbackResistanceIncrease",
         "manaCostPerSecond",
         "cooldown"
       ]
@@ -2945,23 +2951,23 @@
           "color": "$name"
         },
         {
-          "text": " will increase your",
+          "text": " builds up ",
           "color": "$text"
         },
         {
-          "text": " Thorns Damage",
-          "color": "$damage"
+          "text": "quills",
+          "color": "$quillCount"
         },
         {
-          "text": " and",
+          "text": " when you get hit. Turning it off fires them all at the strongest mob nearby, each dealing a share of your ",
           "color": "$text"
         },
         {
-          "text": " chain your thorns ",
-          "color": "$chains"
+          "text": "Thorns Damage",
+          "color": "$gearThorns"
         },
         {
-          "text": "to hit additional targets.",
+          "text": ".",
           "color": "$text"
         },
         {
@@ -2970,17 +2976,17 @@
         }
       ],
       "current": [
-        "additionalThornsDamage",
         "quillCount",
+        "thornsDamage",
+        "knockbackResistanceIncrease",
         "manaCostPerSecond",
-        "additionalManaPerHit",
         "cooldown"
       ],
       "next": [
-        "additionalThornsDamage",
         "quillCount",
+        "thornsDamage",
+        "knockbackResistanceIncrease",
         "manaCostPerSecond",
-        "additionalManaPerHit",
         "cooldown"
       ]
     },
@@ -2999,11 +3005,7 @@
           "color": "$ability_power"
         },
         {
-          "text": "based of your ability power.",
-          "color": "$text"
-        },
-        {
-          "text": "\nThe further it flies, the harder it hits: ",
+          "text": "based of your ability power, from ",
           "color": "$text"
         },
         {
@@ -3011,7 +3013,7 @@
           "color": "$ability_power"
         },
         {
-          "text": " of its damage up close, full damage from 8 blocks away. Your own blast never hurts you.",
+          "text": " up close to full damage at 8 blocks.",
           "color": "$text"
         },
         {
@@ -3957,23 +3959,15 @@
           "color": "$poison"
         },
         {
-          "text": "-infused vial that bounces around. Every bounce leaves a ",
+          "text": "-infused vial that leaves ",
           "color": "$text"
         },
         {
-          "text": "poison pool",
+          "text": "poison pools",
           "color": "$poison"
         },
         {
-          "text": " on the floor for 3 seconds that poisons mobs walking through it for 30% of the vial's poison, up to 3 pools. When it shatters it poisons every mob in a ",
-          "color": "$text"
-        },
-        {
-          "text": "radius",
-          "color": "$radius"
-        },
-        {
-          "text": ", dealing ",
+          "text": " as it bounces, then shatters into a poison cloud, dealing ",
           "color": "$text"
         },
         {
@@ -3981,11 +3975,19 @@
           "color": "$ability_power"
         },
         {
-          "text": " scaled damage over a certain ",
+          "text": " scaled damage in a ",
           "color": "$text"
         },
         {
-          "text": "amount of time",
+          "text": "radius",
+          "color": "$radius"
+        },
+        {
+          "text": " over ",
+          "color": "$text"
+        },
+        {
+          "text": "time",
           "color": "$duration"
         },
         {
@@ -4019,7 +4021,15 @@
     "Shield_Bash_Earthshatter": {
       "description": [
         {
-          "text": "Dash forward and shatter the ground with your shield, dealing an amount of ",
+          "text": "Plant your shield as a wall. Mobs can't get through and their projectiles break on it. Cast again to ",
+          "color": "$text"
+        },
+        {
+          "text": "shatter",
+          "color": "$name"
+        },
+        {
+          "text": " it, dealing ",
           "color": "$text"
         },
         {
@@ -4027,59 +4037,7 @@
           "color": "$damage"
         },
         {
-          "text": " in a wide ",
-          "color": "$text"
-        },
-        {
-          "text": "half-circle",
-          "color": "$radius"
-        },
-        {
-          "text": " in front of you. Mobs hit by the bash can be ",
-          "color": "$text"
-        },
-        {
-          "text": "stunned",
-          "color": "$stun"
-        },
-        {
-          "text": " and ",
-          "color": "$text"
-        },
-        {
-          "text": "knocked back",
-          "color": "$knockback"
-        },
-        {
-          "text": ", with increasing stun chance and knockback strength based on your ",
-          "color": "$text"
-        },
-        {
-          "text": "Block Chance",
-          "color": "$chance"
-        },
-        {
-          "text": ".\n\n",
-          "color": "$text"
-        },
-        {
-          "text": "Each mob hit refunds ",
-          "color": "$text"
-        },
-        {
-          "text": "1 second of cooldown",
-          "color": "$cooldown"
-        },
-        {
-          "text": ", up to ",
-          "color": "$text"
-        },
-        {
-          "text": "80%",
-          "color": "$chance"
-        },
-        {
-          "text": " of the total cooldown.\n\n",
+          "text": " to mobs in front. The longer they pushed against it, the harder it hits.\n\n",
           "color": "$text"
         },
         {
@@ -4091,23 +4049,27 @@
         "manaCost",
         "cooldown",
         "damage",
+        "duration",
+        "holdBonus",
+        "shotBonus",
         "adjustedRadius",
-        "knockback",
         "stunChance"
       ],
       "next": [
         "manaCost",
         "cooldown",
         "damage",
+        "duration",
+        "holdBonus",
+        "shotBonus",
         "adjustedRadius",
-        "knockback",
         "stunChance"
       ]
     },
     "Shield_Bash_Battering_Ram": {
       "description": [
         {
-          "text": "Dash forward and ram mobs with your shield, dealing an amount of ",
+          "text": "Charge forward with your shield up, carrying mobs with you and dealing ",
           "color": "$text"
         },
         {
@@ -4115,7 +4077,7 @@
           "color": "$damage"
         },
         {
-          "text": " in a cone in front of you, knocking them back, and adding ",
+          "text": " plus ",
           "color": "$text"
         },
         {
@@ -4123,11 +4085,27 @@
           "color": "$damage"
         },
         {
-          "text": " on top of the hit.\n\nEach mob hit refunds 1 second of cooldown, up to 80% of the total cooldown.",
+          "text": ". Nothing can hurt you while you charge. Mobs you slam into a wall take ",
           "color": "$text"
         },
         {
-          "text": "\n\n\u2734 Cast Ability ",
+          "text": "big damage",
+          "color": "$damage"
+        },
+        {
+          "text": " and get ",
+          "color": "$text"
+        },
+        {
+          "text": "stunned",
+          "color": "$stun"
+        },
+        {
+          "text": ".\n\n",
+          "color": "$text"
+        },
+        {
+          "text": "\u2734 Cast Ability ",
           "color": "$castType"
         }
       ],
@@ -4136,7 +4114,8 @@
         "cooldown",
         "damage",
         "thornsDamageScalar",
-        "adjustedRadius",
+        "wallSlam",
+        "distance",
         "knockback"
       ],
       "next": [
@@ -4144,14 +4123,15 @@
         "cooldown",
         "damage",
         "thornsDamageScalar",
-        "adjustedRadius",
+        "wallSlam",
+        "distance",
         "knockback"
       ]
     },
     "Earthquake_Singularity": {
       "description": [
         {
-          "text": "Call forth a collapsing earthquake where you stand, dealing ",
+          "text": "You become the singularity: an earthquake follows you wherever you go, sending its shocks out from where you stand and dealing ",
           "color": "$text"
         },
         {
@@ -4167,15 +4147,7 @@
           "color": "$radius"
         },
         {
-          "text": ". Each shock ",
-          "color": "$text"
-        },
-        {
-          "text": "pulls",
-          "color": "$force"
-        },
-        {
-          "text": " hostile mobs toward the center. The quake repeats as ",
+          "text": " around you. The quake repeats as ",
           "color": "$text"
         },
         {
@@ -4193,7 +4165,6 @@
       ],
       "current": [
         "damage",
-        "pullStrength",
         "shockCount",
         "shockInterval",
         "adjustedRadius",
@@ -4202,7 +4173,6 @@
       ],
       "next": [
         "damage",
-        "pullStrength",
         "shockCount",
         "shockInterval",
         "adjustedRadius",
@@ -4599,7 +4569,7 @@
           "color": "$name"
         },
         {
-          "text": " sends out small lightning pulses that knock mobs back and deal a random percentage of your ",
+          "text": " sends out lightning pulses that knock mobs back and deal a random percentage of your ",
           "color": "$text"
         },
         {
@@ -4607,7 +4577,7 @@
           "color": "$ability_power"
         },
         {
-          "text": ". Every mob a pulse hits is shocked: if it crashes into another mob, everything around the crash takes the pulse damage again. Voltaic Impact makes crashes hit harder. It benefits from Lightning Mastery and Lightning Finesse at reduced stun chance.\n\n",
+          "text": ". Mobs that crash into each other take the damage again. It benefits from Lightning Mastery and Lightning Finesse at reduced stun chance.\n\n",
           "color": "$text"
         },
         {
@@ -4821,7 +4791,7 @@
           "color": "$radius"
         },
         {
-          "text": ". The mark shows you where it will land.",
+          "text": ".",
           "color": "$text"
         },
         {
@@ -4863,7 +4833,7 @@
           "color": "$duration"
         },
         {
-          "text": ". Sneak to drop early. You have to touch the ground before you can cast it again, and the cooldown starts when the hover ends. Your own jump never gives you fall damage.\n\n",
+          "text": ".\n\n",
           "color": "$text"
         },
         {
@@ -4882,6 +4852,74 @@
         "manaCost",
         "rangeVertical",
         "adjustedDuration"
+      ]
+    },
+    "Earthquake_Big_Boom": {
+      "description": [
+        {
+          "text": "Spawn a ",
+          "color": "$text"
+        },
+        {
+          "text": "HUGE TNT",
+          "color": "$name"
+        },
+        {
+          "text": ". After its ",
+          "color": "$text"
+        },
+        {
+          "text": "fuse",
+          "color": "$damageInterval"
+        },
+        {
+          "text": " it deals ",
+          "color": "$text"
+        },
+        {
+          "text": "Attack Damage",
+          "color": "$damage"
+        },
+        {
+          "text": " and ",
+          "color": "$text"
+        },
+        {
+          "text": "knocking back",
+          "color": "$knockback"
+        },
+        {
+          "text": " mobs in a ",
+          "color": "$text"
+        },
+        {
+          "text": "radius",
+          "color": "$radius"
+        },
+        {
+          "text": ". Damage decreases the further mobs are from the bomb.\n\n",
+          "color": "$text"
+        },
+        {
+          "text": "\u2734 Cast Ability ",
+          "color": "$castType"
+        }
+      ],
+      "current": [
+        "damage",
+        "fuse",
+        "knockback",
+        "adjustedRadius",
+        "manaCost",
+        "cooldown"
+      ],
+      "next": [
+        "damage",
+        "fuse",
+        "knockback",
+        "adjustedRadius",
+        "manaCost",
+        "cooldown"
       ]
     }
   }
